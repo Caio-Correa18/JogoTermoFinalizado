@@ -114,7 +114,7 @@ namespace TermoLib
 
         public void resetTermo()
         {
-
+            
         }
 
 

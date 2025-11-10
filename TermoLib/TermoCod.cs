@@ -1,4 +1,5 @@
-﻿using System.Data.Common;
+﻿using System.Collections.Specialized;
+using System.Data.Common;
 using System.Xml.Serialization;
 
 namespace TermoLib
@@ -86,7 +87,7 @@ namespace TermoLib
                 char cor;
                 for (int i = 0; i < palavra.Length; i++)
                 {
-
+                   
                     if (palavra[i] == palavraSorteada[i])
                     {
                         cor = 'V';

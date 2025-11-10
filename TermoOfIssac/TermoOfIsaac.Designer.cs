@@ -29,846 +29,849 @@
         private void InitializeComponent()
         {
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(TermoOfIsaac));
-            button11 = new ReaLTaiizor.Controls.Button();
-            button1 = new ReaLTaiizor.Controls.Button();
-            button2 = new ReaLTaiizor.Controls.Button();
-            button4 = new ReaLTaiizor.Controls.Button();
-            button5 = new ReaLTaiizor.Controls.Button();
-            button6 = new ReaLTaiizor.Controls.Button();
-            button7 = new ReaLTaiizor.Controls.Button();
-            button8 = new ReaLTaiizor.Controls.Button();
-            button9 = new ReaLTaiizor.Controls.Button();
-            button10 = new ReaLTaiizor.Controls.Button();
-            button12 = new ReaLTaiizor.Controls.Button();
-            button13 = new ReaLTaiizor.Controls.Button();
-            button14 = new ReaLTaiizor.Controls.Button();
-            button15 = new ReaLTaiizor.Controls.Button();
-            button16 = new ReaLTaiizor.Controls.Button();
-            button17 = new ReaLTaiizor.Controls.Button();
-            button18 = new ReaLTaiizor.Controls.Button();
-            button19 = new ReaLTaiizor.Controls.Button();
-            button20 = new ReaLTaiizor.Controls.Button();
-            button21 = new ReaLTaiizor.Controls.Button();
-            button22 = new ReaLTaiizor.Controls.Button();
-            button23 = new ReaLTaiizor.Controls.Button();
-            button24 = new ReaLTaiizor.Controls.Button();
-            button25 = new ReaLTaiizor.Controls.Button();
-            button26 = new ReaLTaiizor.Controls.Button();
-            button28 = new ReaLTaiizor.Controls.Button();
-            button29 = new ReaLTaiizor.Controls.Button();
-            button30 = new ReaLTaiizor.Controls.Button();
-            button32 = new ReaLTaiizor.Controls.Button();
-            button3 = new ReaLTaiizor.Controls.Button();
-            button27 = new ReaLTaiizor.Controls.Button();
-            button31 = new ReaLTaiizor.Controls.Button();
-            button33 = new ReaLTaiizor.Controls.Button();
-            button34 = new ReaLTaiizor.Controls.Button();
-            button35 = new ReaLTaiizor.Controls.Button();
-            button36 = new ReaLTaiizor.Controls.Button();
-            button37 = new ReaLTaiizor.Controls.Button();
-            button38 = new ReaLTaiizor.Controls.Button();
-            button39 = new ReaLTaiizor.Controls.Button();
-            button40 = new ReaLTaiizor.Controls.Button();
+            btnTeclaQ = new ReaLTaiizor.Controls.Button();
+            btnTeclaW = new ReaLTaiizor.Controls.Button();
+            btnTeclaE = new ReaLTaiizor.Controls.Button();
+            btnTeclaR = new ReaLTaiizor.Controls.Button();
+            btnTeclaT = new ReaLTaiizor.Controls.Button();
+            btnTeclaY = new ReaLTaiizor.Controls.Button();
+            btnTeclaU = new ReaLTaiizor.Controls.Button();
+            btnTeclaI = new ReaLTaiizor.Controls.Button();
+            btnTeclaO = new ReaLTaiizor.Controls.Button();
+            btnTeclaP = new ReaLTaiizor.Controls.Button();
+            btnTeclaL = new ReaLTaiizor.Controls.Button();
+            btnTeclaK = new ReaLTaiizor.Controls.Button();
+            btnTeclaJ = new ReaLTaiizor.Controls.Button();
+            btnTeclaH = new ReaLTaiizor.Controls.Button();
+            btnTeclaG = new ReaLTaiizor.Controls.Button();
+            btnTeclaF = new ReaLTaiizor.Controls.Button();
+            btnTeclaD = new ReaLTaiizor.Controls.Button();
+            btnTeclaS = new ReaLTaiizor.Controls.Button();
+            btnTeclaA = new ReaLTaiizor.Controls.Button();
+            btnEnter = new ReaLTaiizor.Controls.Button();
+            btnApagar = new ReaLTaiizor.Controls.Button();
+            btnTeclaM = new ReaLTaiizor.Controls.Button();
+            btnTeclaN = new ReaLTaiizor.Controls.Button();
+            btnTeclaB = new ReaLTaiizor.Controls.Button();
+            btnTeclaV = new ReaLTaiizor.Controls.Button();
+            btnTeclaC = new ReaLTaiizor.Controls.Button();
+            btnTeclaX = new ReaLTaiizor.Controls.Button();
+            btnTeclaZ = new ReaLTaiizor.Controls.Button();
+            btn11 = new ReaLTaiizor.Controls.Button();
+            btn21 = new ReaLTaiizor.Controls.Button();
+            btn31 = new ReaLTaiizor.Controls.Button();
+            btn41 = new ReaLTaiizor.Controls.Button();
+            btn51 = new ReaLTaiizor.Controls.Button();
+            btn61 = new ReaLTaiizor.Controls.Button();
+            btn62 = new ReaLTaiizor.Controls.Button();
+            btn52 = new ReaLTaiizor.Controls.Button();
+            btn42 = new ReaLTaiizor.Controls.Button();
+            btn32 = new ReaLTaiizor.Controls.Button();
+            btn22 = new ReaLTaiizor.Controls.Button();
+            btn12 = new ReaLTaiizor.Controls.Button();
             button41 = new ReaLTaiizor.Controls.Button();
             button42 = new ReaLTaiizor.Controls.Button();
             button43 = new ReaLTaiizor.Controls.Button();
             button44 = new ReaLTaiizor.Controls.Button();
             button45 = new ReaLTaiizor.Controls.Button();
             button46 = new ReaLTaiizor.Controls.Button();
-            button47 = new ReaLTaiizor.Controls.Button();
-            button48 = new ReaLTaiizor.Controls.Button();
-            button49 = new ReaLTaiizor.Controls.Button();
-            button50 = new ReaLTaiizor.Controls.Button();
-            button51 = new ReaLTaiizor.Controls.Button();
-            button52 = new ReaLTaiizor.Controls.Button();
-            button53 = new ReaLTaiizor.Controls.Button();
-            button54 = new ReaLTaiizor.Controls.Button();
-            button55 = new ReaLTaiizor.Controls.Button();
-            button56 = new ReaLTaiizor.Controls.Button();
-            button57 = new ReaLTaiizor.Controls.Button();
-            button58 = new ReaLTaiizor.Controls.Button();
-            button59 = new ReaLTaiizor.Controls.Button();
-            button60 = new ReaLTaiizor.Controls.Button();
-            button61 = new ReaLTaiizor.Controls.Button();
-            button62 = new ReaLTaiizor.Controls.Button();
-            button63 = new ReaLTaiizor.Controls.Button();
-            button64 = new ReaLTaiizor.Controls.Button();
+            btn63 = new ReaLTaiizor.Controls.Button();
+            btn53 = new ReaLTaiizor.Controls.Button();
+            btn43 = new ReaLTaiizor.Controls.Button();
+            btn33 = new ReaLTaiizor.Controls.Button();
+            btn23 = new ReaLTaiizor.Controls.Button();
+            btn13 = new ReaLTaiizor.Controls.Button();
+            btn64 = new ReaLTaiizor.Controls.Button();
+            btn54 = new ReaLTaiizor.Controls.Button();
+            btn44 = new ReaLTaiizor.Controls.Button();
+            btn34 = new ReaLTaiizor.Controls.Button();
+            btn24 = new ReaLTaiizor.Controls.Button();
+            btn14 = new ReaLTaiizor.Controls.Button();
+            btn65 = new ReaLTaiizor.Controls.Button();
+            btn55 = new ReaLTaiizor.Controls.Button();
+            btn45 = new ReaLTaiizor.Controls.Button();
+            btn35 = new ReaLTaiizor.Controls.Button();
+            btn25 = new ReaLTaiizor.Controls.Button();
+            btn15 = new ReaLTaiizor.Controls.Button();
             pictureBox1 = new PictureBox();
+            gbTabuleiroIssac = new GroupBox();
             ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
+            gbTabuleiroIssac.SuspendLayout();
             SuspendLayout();
             // 
-            // button11
-            // 
-            button11.BackColor = Color.Transparent;
-            button11.BorderColor = Color.FromArgb(227, 224, 216);
-            button11.EnteredBorderColor = Color.FromArgb(227, 224, 216);
-            button11.EnteredColor = Color.FromArgb(227, 224, 216);
-            button11.Font = new Font("IsaacGame", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            button11.Image = null;
-            button11.ImageAlign = ContentAlignment.MiddleLeft;
-            button11.InactiveColor = Color.FromArgb(227, 224, 216);
-            button11.Location = new Point(307, 384);
-            button11.Name = "button11";
-            button11.PressedBorderColor = Color.FromArgb(165, 37, 37);
-            button11.PressedColor = Color.FromArgb(165, 37, 37);
-            button11.Size = new Size(35, 37);
-            button11.TabIndex = 21;
-            button11.Text = "Q";
-            button11.TextAlignment = StringAlignment.Center;
-            // 
-            // button1
-            // 
-            button1.BackColor = Color.Transparent;
-            button1.BorderColor = Color.FromArgb(227, 224, 216);
-            button1.EnteredBorderColor = Color.FromArgb(227, 224, 216);
-            button1.EnteredColor = Color.FromArgb(227, 224, 216);
-            button1.Font = new Font("IsaacGame", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            button1.Image = null;
-            button1.ImageAlign = ContentAlignment.MiddleLeft;
-            button1.InactiveColor = Color.FromArgb(227, 224, 216);
-            button1.Location = new Point(348, 384);
-            button1.Name = "button1";
-            button1.PressedBorderColor = Color.FromArgb(165, 37, 37);
-            button1.PressedColor = Color.FromArgb(165, 37, 37);
-            button1.Size = new Size(35, 37);
-            button1.TabIndex = 22;
-            button1.Text = "w";
-            button1.TextAlignment = StringAlignment.Center;
-            button1.KeyPress += Teclado;
-            // 
-            // button2
-            // 
-            button2.BackColor = Color.Transparent;
-            button2.BorderColor = Color.FromArgb(227, 224, 216);
-            button2.EnteredBorderColor = Color.FromArgb(227, 224, 216);
-            button2.EnteredColor = Color.FromArgb(227, 224, 216);
-            button2.Font = new Font("IsaacGame", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            button2.Image = null;
-            button2.ImageAlign = ContentAlignment.MiddleLeft;
-            button2.InactiveColor = Color.FromArgb(227, 224, 216);
-            button2.Location = new Point(389, 384);
-            button2.Name = "button2";
-            button2.PressedBorderColor = Color.FromArgb(165, 37, 37);
-            button2.PressedColor = Color.FromArgb(165, 37, 37);
-            button2.Size = new Size(35, 37);
-            button2.TabIndex = 23;
-            button2.Text = "E";
-            button2.TextAlignment = StringAlignment.Center;
-            button2.KeyPress += Teclado;
-            // 
-            // button4
-            // 
-            button4.BackColor = Color.Transparent;
-            button4.BorderColor = Color.FromArgb(227, 224, 216);
-            button4.EnteredBorderColor = Color.FromArgb(227, 224, 216);
-            button4.EnteredColor = Color.FromArgb(227, 224, 216);
-            button4.Font = new Font("IsaacGame", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            button4.Image = null;
-            button4.ImageAlign = ContentAlignment.MiddleLeft;
-            button4.InactiveColor = Color.FromArgb(227, 224, 216);
-            button4.Location = new Point(430, 384);
-            button4.Name = "button4";
-            button4.PressedBorderColor = Color.FromArgb(165, 37, 37);
-            button4.PressedColor = Color.FromArgb(165, 37, 37);
-            button4.Size = new Size(35, 37);
-            button4.TabIndex = 25;
-            button4.Text = "R";
-            button4.TextAlignment = StringAlignment.Center;
-            button4.KeyPress += Teclado;
-            // 
-            // button5
-            // 
-            button5.BackColor = Color.Transparent;
-            button5.BorderColor = Color.FromArgb(227, 224, 216);
-            button5.EnteredBorderColor = Color.FromArgb(227, 224, 216);
-            button5.EnteredColor = Color.FromArgb(227, 224, 216);
-            button5.Font = new Font("IsaacGame", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            button5.Image = null;
-            button5.ImageAlign = ContentAlignment.MiddleLeft;
-            button5.InactiveColor = Color.FromArgb(227, 224, 216);
-            button5.Location = new Point(471, 384);
-            button5.Name = "button5";
-            button5.PressedBorderColor = Color.FromArgb(165, 37, 37);
-            button5.PressedColor = Color.FromArgb(165, 37, 37);
-            button5.Size = new Size(35, 37);
-            button5.TabIndex = 26;
-            button5.Text = "T";
-            button5.TextAlignment = StringAlignment.Center;
-            button5.KeyPress += Teclado;
-            // 
-            // button6
-            // 
-            button6.BackColor = Color.Transparent;
-            button6.BorderColor = Color.FromArgb(227, 224, 216);
-            button6.EnteredBorderColor = Color.FromArgb(227, 224, 216);
-            button6.EnteredColor = Color.FromArgb(227, 224, 216);
-            button6.Font = new Font("IsaacGame", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            button6.Image = null;
-            button6.ImageAlign = ContentAlignment.MiddleLeft;
-            button6.InactiveColor = Color.FromArgb(227, 224, 216);
-            button6.Location = new Point(512, 384);
-            button6.Name = "button6";
-            button6.PressedBorderColor = Color.FromArgb(165, 37, 37);
-            button6.PressedColor = Color.FromArgb(165, 37, 37);
-            button6.Size = new Size(35, 37);
-            button6.TabIndex = 27;
-            button6.Text = "Y";
-            button6.TextAlignment = StringAlignment.Center;
-            button6.KeyPress += Teclado;
-            // 
-            // button7
-            // 
-            button7.BackColor = Color.Transparent;
-            button7.BorderColor = Color.FromArgb(227, 224, 216);
-            button7.EnteredBorderColor = Color.FromArgb(227, 224, 216);
-            button7.EnteredColor = Color.FromArgb(227, 224, 216);
-            button7.Font = new Font("IsaacGame", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            button7.Image = null;
-            button7.ImageAlign = ContentAlignment.MiddleLeft;
-            button7.InactiveColor = Color.FromArgb(227, 224, 216);
-            button7.Location = new Point(553, 384);
-            button7.Name = "button7";
-            button7.PressedBorderColor = Color.FromArgb(165, 37, 37);
-            button7.PressedColor = Color.FromArgb(165, 37, 37);
-            button7.Size = new Size(35, 37);
-            button7.TabIndex = 28;
-            button7.Text = "U";
-            button7.TextAlignment = StringAlignment.Center;
-            button7.KeyPress += Teclado;
-            // 
-            // button8
-            // 
-            button8.BackColor = Color.Transparent;
-            button8.BorderColor = Color.FromArgb(227, 224, 216);
-            button8.EnteredBorderColor = Color.FromArgb(227, 224, 216);
-            button8.EnteredColor = Color.FromArgb(227, 224, 216);
-            button8.Font = new Font("IsaacGame", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            button8.Image = null;
-            button8.ImageAlign = ContentAlignment.MiddleLeft;
-            button8.InactiveColor = Color.FromArgb(227, 224, 216);
-            button8.Location = new Point(594, 384);
-            button8.Name = "button8";
-            button8.PressedBorderColor = Color.FromArgb(165, 37, 37);
-            button8.PressedColor = Color.FromArgb(165, 37, 37);
-            button8.Size = new Size(35, 37);
-            button8.TabIndex = 29;
-            button8.Text = "I";
-            button8.TextAlignment = StringAlignment.Center;
-            button8.KeyPress += Teclado;
-            // 
-            // button9
-            // 
-            button9.BackColor = Color.Transparent;
-            button9.BorderColor = Color.FromArgb(227, 224, 216);
-            button9.EnteredBorderColor = Color.FromArgb(227, 224, 216);
-            button9.EnteredColor = Color.FromArgb(227, 224, 216);
-            button9.Font = new Font("IsaacGame", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            button9.Image = null;
-            button9.ImageAlign = ContentAlignment.MiddleLeft;
-            button9.InactiveColor = Color.FromArgb(227, 224, 216);
-            button9.Location = new Point(635, 384);
-            button9.Name = "button9";
-            button9.PressedBorderColor = Color.FromArgb(165, 37, 37);
-            button9.PressedColor = Color.FromArgb(165, 37, 37);
-            button9.Size = new Size(35, 37);
-            button9.TabIndex = 30;
-            button9.Text = "O";
-            button9.TextAlignment = StringAlignment.Center;
-            button9.KeyPress += Teclado;
-            // 
-            // button10
-            // 
-            button10.BackColor = Color.Transparent;
-            button10.BorderColor = Color.FromArgb(227, 224, 216);
-            button10.EnteredBorderColor = Color.FromArgb(227, 224, 216);
-            button10.EnteredColor = Color.FromArgb(227, 224, 216);
-            button10.Font = new Font("IsaacGame", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            button10.Image = null;
-            button10.ImageAlign = ContentAlignment.MiddleLeft;
-            button10.InactiveColor = Color.FromArgb(227, 224, 216);
-            button10.Location = new Point(664, 382);
-            button10.Name = "button10";
-            button10.PressedBorderColor = Color.FromArgb(165, 37, 37);
-            button10.PressedColor = Color.FromArgb(165, 37, 37);
-            button10.Size = new Size(35, 37);
-            button10.TabIndex = 31;
-            button10.Text = "P";
-            button10.TextAlignment = StringAlignment.Center;
-            button10.KeyPress += Teclado;
-            // 
-            // button12
-            // 
-            button12.BackColor = Color.Transparent;
-            button12.BorderColor = Color.FromArgb(227, 224, 216);
-            button12.EnteredBorderColor = Color.FromArgb(227, 224, 216);
-            button12.EnteredColor = Color.FromArgb(227, 224, 216);
-            button12.Font = new Font("IsaacGame", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            button12.Image = null;
-            button12.ImageAlign = ContentAlignment.MiddleLeft;
-            button12.InactiveColor = Color.FromArgb(227, 224, 216);
-            button12.Location = new Point(654, 427);
-            button12.Name = "button12";
-            button12.PressedBorderColor = Color.FromArgb(165, 37, 37);
-            button12.PressedColor = Color.FromArgb(165, 37, 37);
-            button12.Size = new Size(35, 37);
-            button12.TabIndex = 40;
-            button12.Text = "L";
-            button12.TextAlignment = StringAlignment.Center;
-            button12.KeyPress += Teclado;
-            // 
-            // button13
-            // 
-            button13.BackColor = Color.Transparent;
-            button13.BorderColor = Color.FromArgb(227, 224, 216);
-            button13.EnteredBorderColor = Color.FromArgb(227, 224, 216);
-            button13.EnteredColor = Color.FromArgb(227, 224, 216);
-            button13.Font = new Font("IsaacGame", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            button13.Image = null;
-            button13.ImageAlign = ContentAlignment.MiddleLeft;
-            button13.InactiveColor = Color.FromArgb(227, 224, 216);
-            button13.Location = new Point(613, 427);
-            button13.Name = "button13";
-            button13.PressedBorderColor = Color.FromArgb(165, 37, 37);
-            button13.PressedColor = Color.FromArgb(165, 37, 37);
-            button13.Size = new Size(35, 37);
-            button13.TabIndex = 39;
-            button13.Text = "K";
-            button13.TextAlignment = StringAlignment.Center;
-            button13.KeyPress += Teclado;
-            // 
-            // button14
-            // 
-            button14.BackColor = Color.Transparent;
-            button14.BorderColor = Color.FromArgb(227, 224, 216);
-            button14.EnteredBorderColor = Color.FromArgb(227, 224, 216);
-            button14.EnteredColor = Color.FromArgb(227, 224, 216);
-            button14.Font = new Font("IsaacGame", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            button14.Image = null;
-            button14.ImageAlign = ContentAlignment.MiddleLeft;
-            button14.InactiveColor = Color.FromArgb(227, 224, 216);
-            button14.Location = new Point(572, 427);
-            button14.Name = "button14";
-            button14.PressedBorderColor = Color.FromArgb(165, 37, 37);
-            button14.PressedColor = Color.FromArgb(165, 37, 37);
-            button14.Size = new Size(35, 37);
-            button14.TabIndex = 38;
-            button14.Text = "J";
-            button14.TextAlignment = StringAlignment.Center;
-            button14.KeyPress += Teclado;
-            // 
-            // button15
-            // 
-            button15.BackColor = Color.Transparent;
-            button15.BorderColor = Color.FromArgb(227, 224, 216);
-            button15.EnteredBorderColor = Color.FromArgb(227, 224, 216);
-            button15.EnteredColor = Color.FromArgb(227, 224, 216);
-            button15.Font = new Font("IsaacGame", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            button15.Image = null;
-            button15.ImageAlign = ContentAlignment.MiddleLeft;
-            button15.InactiveColor = Color.FromArgb(227, 224, 216);
-            button15.Location = new Point(531, 427);
-            button15.Name = "button15";
-            button15.PressedBorderColor = Color.FromArgb(165, 37, 37);
-            button15.PressedColor = Color.FromArgb(165, 37, 37);
-            button15.Size = new Size(35, 37);
-            button15.TabIndex = 37;
-            button15.Text = "H";
-            button15.TextAlignment = StringAlignment.Center;
-            button15.KeyPress += Teclado;
-            // 
-            // button16
-            // 
-            button16.BackColor = Color.Transparent;
-            button16.BorderColor = Color.FromArgb(227, 224, 216);
-            button16.EnteredBorderColor = Color.FromArgb(227, 224, 216);
-            button16.EnteredColor = Color.FromArgb(227, 224, 216);
-            button16.Font = new Font("IsaacGame", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            button16.Image = null;
-            button16.ImageAlign = ContentAlignment.MiddleLeft;
-            button16.InactiveColor = Color.FromArgb(227, 224, 216);
-            button16.Location = new Point(490, 427);
-            button16.Name = "button16";
-            button16.PressedBorderColor = Color.FromArgb(165, 37, 37);
-            button16.PressedColor = Color.FromArgb(165, 37, 37);
-            button16.Size = new Size(35, 37);
-            button16.TabIndex = 36;
-            button16.Text = "G";
-            button16.TextAlignment = StringAlignment.Center;
-            button16.KeyPress += Teclado;
-            // 
-            // button17
-            // 
-            button17.BackColor = Color.Transparent;
-            button17.BorderColor = Color.FromArgb(227, 224, 216);
-            button17.EnteredBorderColor = Color.FromArgb(227, 224, 216);
-            button17.EnteredColor = Color.FromArgb(227, 224, 216);
-            button17.Font = new Font("IsaacGame", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            button17.Image = null;
-            button17.ImageAlign = ContentAlignment.MiddleLeft;
-            button17.InactiveColor = Color.FromArgb(227, 224, 216);
-            button17.Location = new Point(449, 427);
-            button17.Name = "button17";
-            button17.PressedBorderColor = Color.FromArgb(165, 37, 37);
-            button17.PressedColor = Color.FromArgb(165, 37, 37);
-            button17.Size = new Size(35, 37);
-            button17.TabIndex = 35;
-            button17.Text = "F";
-            button17.TextAlignment = StringAlignment.Center;
-            button17.KeyPress += Teclado;
-            // 
-            // button18
-            // 
-            button18.BackColor = Color.Transparent;
-            button18.BorderColor = Color.FromArgb(227, 224, 216);
-            button18.EnteredBorderColor = Color.FromArgb(227, 224, 216);
-            button18.EnteredColor = Color.FromArgb(227, 224, 216);
-            button18.Font = new Font("IsaacGame", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            button18.Image = null;
-            button18.ImageAlign = ContentAlignment.MiddleLeft;
-            button18.InactiveColor = Color.FromArgb(227, 224, 216);
-            button18.Location = new Point(408, 427);
-            button18.Name = "button18";
-            button18.PressedBorderColor = Color.FromArgb(165, 37, 37);
-            button18.PressedColor = Color.FromArgb(165, 37, 37);
-            button18.Size = new Size(35, 37);
-            button18.TabIndex = 34;
-            button18.Text = "D";
-            button18.TextAlignment = StringAlignment.Center;
-            button18.KeyPress += Teclado;
-            // 
-            // button19
-            // 
-            button19.BackColor = Color.Transparent;
-            button19.BorderColor = Color.FromArgb(227, 224, 216);
-            button19.EnteredBorderColor = Color.FromArgb(227, 224, 216);
-            button19.EnteredColor = Color.FromArgb(227, 224, 216);
-            button19.Font = new Font("IsaacGame", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            button19.Image = null;
-            button19.ImageAlign = ContentAlignment.MiddleLeft;
-            button19.InactiveColor = Color.FromArgb(227, 224, 216);
-            button19.Location = new Point(367, 427);
-            button19.Name = "button19";
-            button19.PressedBorderColor = Color.FromArgb(165, 37, 37);
-            button19.PressedColor = Color.FromArgb(165, 37, 37);
-            button19.Size = new Size(35, 37);
-            button19.TabIndex = 33;
-            button19.Text = "S";
-            button19.TextAlignment = StringAlignment.Center;
-            button19.KeyPress += Teclado;
-            // 
-            // button20
-            // 
-            button20.BackColor = Color.Transparent;
-            button20.BorderColor = Color.FromArgb(227, 224, 216);
-            button20.EnteredBorderColor = Color.FromArgb(227, 224, 216);
-            button20.EnteredColor = Color.FromArgb(227, 224, 216);
-            button20.Font = new Font("IsaacGame", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            button20.Image = null;
-            button20.ImageAlign = ContentAlignment.MiddleLeft;
-            button20.InactiveColor = Color.FromArgb(227, 224, 216);
-            button20.Location = new Point(326, 427);
-            button20.Name = "button20";
-            button20.PressedBorderColor = Color.FromArgb(165, 37, 37);
-            button20.PressedColor = Color.FromArgb(165, 37, 37);
-            button20.Size = new Size(35, 37);
-            button20.TabIndex = 32;
-            button20.Text = "A";
-            button20.TextAlignment = StringAlignment.Center;
-            button20.KeyPress += Teclado;
-            // 
-            // button21
-            // 
-            button21.BackColor = Color.Transparent;
-            button21.BorderColor = Color.FromArgb(227, 224, 216);
-            button21.EnteredBorderColor = Color.FromArgb(227, 224, 216);
-            button21.EnteredColor = Color.FromArgb(227, 224, 216);
-            button21.Font = new Font("IsaacGame", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            button21.Image = null;
-            button21.ImageAlign = ContentAlignment.MiddleLeft;
-            button21.InactiveColor = Color.FromArgb(227, 224, 216);
-            button21.Location = new Point(763, 251);
-            button21.Name = "button21";
-            button21.PressedBorderColor = Color.FromArgb(165, 37, 37);
-            button21.PressedColor = Color.FromArgb(165, 37, 37);
-            button21.Size = new Size(70, 37);
-            button21.TabIndex = 41;
-            button21.Text = "Enter";
-            button21.TextAlignment = StringAlignment.Center;
-            // 
-            // button22
-            // 
-            button22.BackColor = Color.Transparent;
-            button22.BorderColor = Color.FromArgb(227, 224, 216);
-            button22.EnteredBorderColor = Color.FromArgb(227, 224, 216);
-            button22.EnteredColor = Color.FromArgb(227, 224, 216);
-            button22.Font = new Font("IsaacGame", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            button22.Image = null;
-            button22.ImageAlign = ContentAlignment.MiddleLeft;
-            button22.InactiveColor = Color.FromArgb(227, 224, 216);
-            button22.Location = new Point(763, 294);
-            button22.Name = "button22";
-            button22.PressedBorderColor = Color.FromArgb(165, 37, 37);
-            button22.PressedColor = Color.FromArgb(165, 37, 37);
-            button22.Size = new Size(36, 37);
-            button22.TabIndex = 42;
-            button22.Text = "⌫";
-            button22.TextAlignment = StringAlignment.Center;
-            // 
-            // button23
-            // 
-            button23.BackColor = Color.Transparent;
-            button23.BorderColor = Color.FromArgb(227, 224, 216);
-            button23.EnteredBorderColor = Color.FromArgb(227, 224, 216);
-            button23.EnteredColor = Color.FromArgb(227, 224, 216);
-            button23.Font = new Font("IsaacGame", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            button23.Image = null;
-            button23.ImageAlign = ContentAlignment.MiddleLeft;
-            button23.InactiveColor = Color.FromArgb(227, 224, 216);
-            button23.Location = new Point(594, 470);
-            button23.Name = "button23";
-            button23.PressedBorderColor = Color.FromArgb(165, 37, 37);
-            button23.PressedColor = Color.FromArgb(165, 37, 37);
-            button23.Size = new Size(35, 37);
-            button23.TabIndex = 51;
-            button23.Text = "O";
-            button23.TextAlignment = StringAlignment.Center;
-            button23.KeyPress += Teclado;
-            // 
-            // button24
-            // 
-            button24.BackColor = Color.Transparent;
-            button24.BorderColor = Color.FromArgb(227, 224, 216);
-            button24.EnteredBorderColor = Color.FromArgb(227, 224, 216);
-            button24.EnteredColor = Color.FromArgb(227, 224, 216);
-            button24.Font = new Font("IsaacGame", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            button24.Image = null;
-            button24.ImageAlign = ContentAlignment.MiddleLeft;
-            button24.InactiveColor = Color.FromArgb(227, 224, 216);
-            button24.Location = new Point(553, 470);
-            button24.Name = "button24";
-            button24.PressedBorderColor = Color.FromArgb(165, 37, 37);
-            button24.PressedColor = Color.FromArgb(165, 37, 37);
-            button24.Size = new Size(35, 37);
-            button24.TabIndex = 50;
-            button24.Text = "I";
-            button24.TextAlignment = StringAlignment.Center;
-            button24.KeyPress += Teclado;
-            // 
-            // button25
-            // 
-            button25.BackColor = Color.Transparent;
-            button25.BorderColor = Color.FromArgb(227, 224, 216);
-            button25.EnteredBorderColor = Color.FromArgb(227, 224, 216);
-            button25.EnteredColor = Color.FromArgb(227, 224, 216);
-            button25.Font = new Font("IsaacGame", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            button25.Image = null;
-            button25.ImageAlign = ContentAlignment.MiddleLeft;
-            button25.InactiveColor = Color.FromArgb(227, 224, 216);
-            button25.Location = new Point(512, 470);
-            button25.Name = "button25";
-            button25.PressedBorderColor = Color.FromArgb(165, 37, 37);
-            button25.PressedColor = Color.FromArgb(165, 37, 37);
-            button25.Size = new Size(35, 37);
-            button25.TabIndex = 49;
-            button25.Text = "B";
-            button25.TextAlignment = StringAlignment.Center;
-            button25.KeyPress += Teclado;
-            // 
-            // button26
-            // 
-            button26.BackColor = Color.Transparent;
-            button26.BorderColor = Color.FromArgb(227, 224, 216);
-            button26.EnteredBorderColor = Color.FromArgb(227, 224, 216);
-            button26.EnteredColor = Color.FromArgb(227, 224, 216);
-            button26.Font = new Font("IsaacGame", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            button26.Image = null;
-            button26.ImageAlign = ContentAlignment.MiddleLeft;
-            button26.InactiveColor = Color.FromArgb(227, 224, 216);
-            button26.Location = new Point(471, 470);
-            button26.Name = "button26";
-            button26.PressedBorderColor = Color.FromArgb(165, 37, 37);
-            button26.PressedColor = Color.FromArgb(165, 37, 37);
-            button26.Size = new Size(35, 37);
-            button26.TabIndex = 48;
-            button26.Text = "V";
-            button26.TextAlignment = StringAlignment.Center;
-            button26.KeyPress += Teclado;
-            // 
-            // button28
-            // 
-            button28.BackColor = Color.Transparent;
-            button28.BorderColor = Color.FromArgb(227, 224, 216);
-            button28.EnteredBorderColor = Color.FromArgb(227, 224, 216);
-            button28.EnteredColor = Color.FromArgb(227, 224, 216);
-            button28.Font = new Font("IsaacGame", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            button28.Image = null;
-            button28.ImageAlign = ContentAlignment.MiddleLeft;
-            button28.InactiveColor = Color.FromArgb(227, 224, 216);
-            button28.Location = new Point(430, 470);
-            button28.Name = "button28";
-            button28.PressedBorderColor = Color.FromArgb(165, 37, 37);
-            button28.PressedColor = Color.FromArgb(165, 37, 37);
-            button28.Size = new Size(35, 37);
-            button28.TabIndex = 46;
-            button28.Text = "C";
-            button28.TextAlignment = StringAlignment.Center;
-            button28.KeyPress += Teclado;
-            // 
-            // button29
-            // 
-            button29.BackColor = Color.Transparent;
-            button29.BorderColor = Color.FromArgb(227, 224, 216);
-            button29.EnteredBorderColor = Color.FromArgb(227, 224, 216);
-            button29.EnteredColor = Color.FromArgb(227, 224, 216);
-            button29.Font = new Font("IsaacGame", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            button29.Image = null;
-            button29.ImageAlign = ContentAlignment.MiddleLeft;
-            button29.InactiveColor = Color.FromArgb(227, 224, 216);
-            button29.Location = new Point(389, 470);
-            button29.Name = "button29";
-            button29.PressedBorderColor = Color.FromArgb(165, 37, 37);
-            button29.PressedColor = Color.FromArgb(165, 37, 37);
-            button29.Size = new Size(35, 37);
-            button29.TabIndex = 45;
-            button29.Text = "X";
-            button29.TextAlignment = StringAlignment.Center;
-            button29.KeyPress += Teclado;
-            // 
-            // button30
-            // 
-            button30.BackColor = Color.Transparent;
-            button30.BorderColor = Color.FromArgb(227, 224, 216);
-            button30.EnteredBorderColor = Color.FromArgb(227, 224, 216);
-            button30.EnteredColor = Color.FromArgb(227, 224, 216);
-            button30.Font = new Font("IsaacGame", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            button30.Image = null;
-            button30.ImageAlign = ContentAlignment.MiddleLeft;
-            button30.InactiveColor = Color.FromArgb(227, 224, 216);
-            button30.Location = new Point(348, 470);
-            button30.Name = "button30";
-            button30.PressedBorderColor = Color.FromArgb(165, 37, 37);
-            button30.PressedColor = Color.FromArgb(165, 37, 37);
-            button30.Size = new Size(35, 37);
-            button30.TabIndex = 44;
-            button30.Text = "Z";
-            button30.TextAlignment = StringAlignment.Center;
-            button30.KeyPress += Teclado;
-            // 
-            // button32
-            // 
-            button32.BackColor = Color.Transparent;
-            button32.BorderColor = Color.FromArgb(227, 224, 216);
-            button32.EnteredBorderColor = Color.FromArgb(227, 224, 216);
-            button32.EnteredColor = Color.FromArgb(227, 224, 216);
-            button32.Font = new Font("IsaacGame", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            button32.Image = null;
-            button32.ImageAlign = ContentAlignment.MiddleLeft;
-            button32.InactiveColor = Color.FromArgb(227, 224, 216);
-            button32.Location = new Point(338, 58);
-            button32.Name = "button32";
-            button32.PressedBorderColor = Color.FromArgb(165, 37, 37);
-            button32.PressedColor = Color.FromArgb(165, 37, 37);
-            button32.Size = new Size(54, 44);
-            button32.TabIndex = 60;
-            button32.TextAlignment = StringAlignment.Center;
-            // 
-            // button3
-            // 
-            button3.BackColor = Color.Transparent;
-            button3.BorderColor = Color.FromArgb(227, 224, 216);
-            button3.EnteredBorderColor = Color.FromArgb(227, 224, 216);
-            button3.EnteredColor = Color.FromArgb(227, 224, 216);
-            button3.Font = new Font("IsaacGame", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            button3.Image = null;
-            button3.ImageAlign = ContentAlignment.MiddleLeft;
-            button3.InactiveColor = Color.FromArgb(227, 224, 216);
-            button3.Location = new Point(338, 108);
-            button3.Name = "button3";
-            button3.PressedBorderColor = Color.FromArgb(165, 37, 37);
-            button3.PressedColor = Color.FromArgb(165, 37, 37);
-            button3.Size = new Size(54, 44);
-            button3.TabIndex = 61;
-            button3.TextAlignment = StringAlignment.Center;
-            // 
-            // button27
-            // 
-            button27.BackColor = Color.Transparent;
-            button27.BorderColor = Color.FromArgb(227, 224, 216);
-            button27.EnteredBorderColor = Color.FromArgb(227, 224, 216);
-            button27.EnteredColor = Color.FromArgb(227, 224, 216);
-            button27.Font = new Font("IsaacGame", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            button27.Image = null;
-            button27.ImageAlign = ContentAlignment.MiddleLeft;
-            button27.InactiveColor = Color.FromArgb(227, 224, 216);
-            button27.Location = new Point(338, 158);
-            button27.Name = "button27";
-            button27.PressedBorderColor = Color.FromArgb(165, 37, 37);
-            button27.PressedColor = Color.FromArgb(165, 37, 37);
-            button27.Size = new Size(54, 44);
-            button27.TabIndex = 62;
-            button27.TextAlignment = StringAlignment.Center;
-            // 
-            // button31
-            // 
-            button31.BackColor = Color.Transparent;
-            button31.BorderColor = Color.FromArgb(227, 224, 216);
-            button31.EnteredBorderColor = Color.FromArgb(227, 224, 216);
-            button31.EnteredColor = Color.FromArgb(227, 224, 216);
-            button31.Font = new Font("IsaacGame", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            button31.Image = null;
-            button31.ImageAlign = ContentAlignment.MiddleLeft;
-            button31.InactiveColor = Color.FromArgb(227, 224, 216);
-            button31.Location = new Point(338, 208);
-            button31.Name = "button31";
-            button31.PressedBorderColor = Color.FromArgb(165, 37, 37);
-            button31.PressedColor = Color.FromArgb(165, 37, 37);
-            button31.Size = new Size(54, 44);
-            button31.TabIndex = 63;
-            button31.TextAlignment = StringAlignment.Center;
-            // 
-            // button33
-            // 
-            button33.BackColor = Color.Transparent;
-            button33.BorderColor = Color.FromArgb(227, 224, 216);
-            button33.EnteredBorderColor = Color.FromArgb(227, 224, 216);
-            button33.EnteredColor = Color.FromArgb(227, 224, 216);
-            button33.Font = new Font("IsaacGame", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            button33.Image = null;
-            button33.ImageAlign = ContentAlignment.MiddleLeft;
-            button33.InactiveColor = Color.FromArgb(227, 224, 216);
-            button33.Location = new Point(338, 258);
-            button33.Name = "button33";
-            button33.PressedBorderColor = Color.FromArgb(165, 37, 37);
-            button33.PressedColor = Color.FromArgb(165, 37, 37);
-            button33.Size = new Size(54, 44);
-            button33.TabIndex = 64;
-            button33.TextAlignment = StringAlignment.Center;
-            // 
-            // button34
-            // 
-            button34.BackColor = Color.Transparent;
-            button34.BorderColor = Color.FromArgb(227, 224, 216);
-            button34.EnteredBorderColor = Color.FromArgb(227, 224, 216);
-            button34.EnteredColor = Color.FromArgb(227, 224, 216);
-            button34.Font = new Font("IsaacGame", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            button34.Image = null;
-            button34.ImageAlign = ContentAlignment.MiddleLeft;
-            button34.InactiveColor = Color.FromArgb(227, 224, 216);
-            button34.Location = new Point(338, 308);
-            button34.Name = "button34";
-            button34.PressedBorderColor = Color.FromArgb(165, 37, 37);
-            button34.PressedColor = Color.FromArgb(165, 37, 37);
-            button34.Size = new Size(54, 44);
-            button34.TabIndex = 65;
-            button34.TextAlignment = StringAlignment.Center;
-            // 
-            // button35
-            // 
-            button35.BackColor = Color.Transparent;
-            button35.BorderColor = Color.FromArgb(227, 224, 216);
-            button35.EnteredBorderColor = Color.FromArgb(227, 224, 216);
-            button35.EnteredColor = Color.FromArgb(227, 224, 216);
-            button35.Font = new Font("IsaacGame", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            button35.Image = null;
-            button35.ImageAlign = ContentAlignment.MiddleLeft;
-            button35.InactiveColor = Color.FromArgb(227, 224, 216);
-            button35.Location = new Point(398, 308);
-            button35.Name = "button35";
-            button35.PressedBorderColor = Color.FromArgb(165, 37, 37);
-            button35.PressedColor = Color.FromArgb(165, 37, 37);
-            button35.Size = new Size(54, 44);
-            button35.TabIndex = 71;
-            button35.TextAlignment = StringAlignment.Center;
-            // 
-            // button36
-            // 
-            button36.BackColor = Color.Transparent;
-            button36.BorderColor = Color.FromArgb(227, 224, 216);
-            button36.EnteredBorderColor = Color.FromArgb(227, 224, 216);
-            button36.EnteredColor = Color.FromArgb(227, 224, 216);
-            button36.Font = new Font("IsaacGame", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            button36.Image = null;
-            button36.ImageAlign = ContentAlignment.MiddleLeft;
-            button36.InactiveColor = Color.FromArgb(227, 224, 216);
-            button36.Location = new Point(398, 258);
-            button36.Name = "button36";
-            button36.PressedBorderColor = Color.FromArgb(165, 37, 37);
-            button36.PressedColor = Color.FromArgb(165, 37, 37);
-            button36.Size = new Size(54, 44);
-            button36.TabIndex = 70;
-            button36.TextAlignment = StringAlignment.Center;
-            // 
-            // button37
-            // 
-            button37.BackColor = Color.Transparent;
-            button37.BorderColor = Color.FromArgb(227, 224, 216);
-            button37.EnteredBorderColor = Color.FromArgb(227, 224, 216);
-            button37.EnteredColor = Color.FromArgb(227, 224, 216);
-            button37.Font = new Font("IsaacGame", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            button37.Image = null;
-            button37.ImageAlign = ContentAlignment.MiddleLeft;
-            button37.InactiveColor = Color.FromArgb(227, 224, 216);
-            button37.Location = new Point(398, 208);
-            button37.Name = "button37";
-            button37.PressedBorderColor = Color.FromArgb(165, 37, 37);
-            button37.PressedColor = Color.FromArgb(165, 37, 37);
-            button37.Size = new Size(54, 44);
-            button37.TabIndex = 69;
-            button37.TextAlignment = StringAlignment.Center;
-            // 
-            // button38
-            // 
-            button38.BackColor = Color.Transparent;
-            button38.BorderColor = Color.FromArgb(227, 224, 216);
-            button38.EnteredBorderColor = Color.FromArgb(227, 224, 216);
-            button38.EnteredColor = Color.FromArgb(227, 224, 216);
-            button38.Font = new Font("IsaacGame", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            button38.Image = null;
-            button38.ImageAlign = ContentAlignment.MiddleLeft;
-            button38.InactiveColor = Color.FromArgb(227, 224, 216);
-            button38.Location = new Point(398, 158);
-            button38.Name = "button38";
-            button38.PressedBorderColor = Color.FromArgb(165, 37, 37);
-            button38.PressedColor = Color.FromArgb(165, 37, 37);
-            button38.Size = new Size(54, 44);
-            button38.TabIndex = 68;
-            button38.TextAlignment = StringAlignment.Center;
-            // 
-            // button39
-            // 
-            button39.BackColor = Color.Transparent;
-            button39.BorderColor = Color.FromArgb(227, 224, 216);
-            button39.EnteredBorderColor = Color.FromArgb(227, 224, 216);
-            button39.EnteredColor = Color.FromArgb(227, 224, 216);
-            button39.Font = new Font("IsaacGame", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            button39.Image = null;
-            button39.ImageAlign = ContentAlignment.MiddleLeft;
-            button39.InactiveColor = Color.FromArgb(227, 224, 216);
-            button39.Location = new Point(398, 108);
-            button39.Name = "button39";
-            button39.PressedBorderColor = Color.FromArgb(165, 37, 37);
-            button39.PressedColor = Color.FromArgb(165, 37, 37);
-            button39.Size = new Size(54, 44);
-            button39.TabIndex = 67;
-            button39.TextAlignment = StringAlignment.Center;
-            // 
-            // button40
-            // 
-            button40.BackColor = Color.Transparent;
-            button40.BorderColor = Color.FromArgb(227, 224, 216);
-            button40.EnteredBorderColor = Color.FromArgb(227, 224, 216);
-            button40.EnteredColor = Color.FromArgb(227, 224, 216);
-            button40.Font = new Font("IsaacGame", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            button40.Image = null;
-            button40.ImageAlign = ContentAlignment.MiddleLeft;
-            button40.InactiveColor = Color.FromArgb(227, 224, 216);
-            button40.Location = new Point(398, 58);
-            button40.Name = "button40";
-            button40.PressedBorderColor = Color.FromArgb(165, 37, 37);
-            button40.PressedColor = Color.FromArgb(165, 37, 37);
-            button40.Size = new Size(54, 44);
-            button40.TabIndex = 66;
-            button40.TextAlignment = StringAlignment.Center;
+            // btnTeclaQ
+            // 
+            btnTeclaQ.BackColor = Color.Transparent;
+            btnTeclaQ.BorderColor = Color.FromArgb(227, 224, 216);
+            btnTeclaQ.EnteredBorderColor = Color.FromArgb(227, 224, 216);
+            btnTeclaQ.EnteredColor = Color.FromArgb(227, 224, 216);
+            btnTeclaQ.Font = new Font("Microsoft Sans Serif", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btnTeclaQ.Image = null;
+            btnTeclaQ.ImageAlign = ContentAlignment.MiddleLeft;
+            btnTeclaQ.InactiveColor = Color.FromArgb(227, 224, 216);
+            btnTeclaQ.Location = new Point(307, 384);
+            btnTeclaQ.Name = "btnTeclaQ";
+            btnTeclaQ.PressedBorderColor = Color.FromArgb(165, 37, 37);
+            btnTeclaQ.PressedColor = Color.FromArgb(165, 37, 37);
+            btnTeclaQ.Size = new Size(35, 37);
+            btnTeclaQ.TabIndex = 21;
+            btnTeclaQ.Text = "Q";
+            btnTeclaQ.TextAlignment = StringAlignment.Center;
+            // 
+            // btnTeclaW
+            // 
+            btnTeclaW.BackColor = Color.Transparent;
+            btnTeclaW.BorderColor = Color.FromArgb(227, 224, 216);
+            btnTeclaW.EnteredBorderColor = Color.FromArgb(227, 224, 216);
+            btnTeclaW.EnteredColor = Color.FromArgb(227, 224, 216);
+            btnTeclaW.Font = new Font("Microsoft Sans Serif", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btnTeclaW.Image = null;
+            btnTeclaW.ImageAlign = ContentAlignment.MiddleLeft;
+            btnTeclaW.InactiveColor = Color.FromArgb(227, 224, 216);
+            btnTeclaW.Location = new Point(348, 384);
+            btnTeclaW.Name = "btnTeclaW";
+            btnTeclaW.PressedBorderColor = Color.FromArgb(165, 37, 37);
+            btnTeclaW.PressedColor = Color.FromArgb(165, 37, 37);
+            btnTeclaW.Size = new Size(35, 37);
+            btnTeclaW.TabIndex = 22;
+            btnTeclaW.Text = "w";
+            btnTeclaW.TextAlignment = StringAlignment.Center;
+            btnTeclaW.Click += Teclado;
+            // 
+            // btnTeclaE
+            // 
+            btnTeclaE.BackColor = Color.Transparent;
+            btnTeclaE.BorderColor = Color.FromArgb(227, 224, 216);
+            btnTeclaE.EnteredBorderColor = Color.FromArgb(227, 224, 216);
+            btnTeclaE.EnteredColor = Color.FromArgb(227, 224, 216);
+            btnTeclaE.Font = new Font("Microsoft Sans Serif", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btnTeclaE.Image = null;
+            btnTeclaE.ImageAlign = ContentAlignment.MiddleLeft;
+            btnTeclaE.InactiveColor = Color.FromArgb(227, 224, 216);
+            btnTeclaE.Location = new Point(389, 384);
+            btnTeclaE.Name = "btnTeclaE";
+            btnTeclaE.PressedBorderColor = Color.FromArgb(165, 37, 37);
+            btnTeclaE.PressedColor = Color.FromArgb(165, 37, 37);
+            btnTeclaE.Size = new Size(35, 37);
+            btnTeclaE.TabIndex = 23;
+            btnTeclaE.Text = "E";
+            btnTeclaE.TextAlignment = StringAlignment.Center;
+            btnTeclaE.Click += Teclado;
+            // 
+            // btnTeclaR
+            // 
+            btnTeclaR.BackColor = Color.Transparent;
+            btnTeclaR.BorderColor = Color.FromArgb(227, 224, 216);
+            btnTeclaR.EnteredBorderColor = Color.FromArgb(227, 224, 216);
+            btnTeclaR.EnteredColor = Color.FromArgb(227, 224, 216);
+            btnTeclaR.Font = new Font("Microsoft Sans Serif", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btnTeclaR.Image = null;
+            btnTeclaR.ImageAlign = ContentAlignment.MiddleLeft;
+            btnTeclaR.InactiveColor = Color.FromArgb(227, 224, 216);
+            btnTeclaR.Location = new Point(430, 384);
+            btnTeclaR.Name = "btnTeclaR";
+            btnTeclaR.PressedBorderColor = Color.FromArgb(165, 37, 37);
+            btnTeclaR.PressedColor = Color.FromArgb(165, 37, 37);
+            btnTeclaR.Size = new Size(35, 37);
+            btnTeclaR.TabIndex = 25;
+            btnTeclaR.Text = "R";
+            btnTeclaR.TextAlignment = StringAlignment.Center;
+            btnTeclaR.Click += Teclado;
+            // 
+            // btnTeclaT
+            // 
+            btnTeclaT.BackColor = Color.Transparent;
+            btnTeclaT.BorderColor = Color.FromArgb(227, 224, 216);
+            btnTeclaT.EnteredBorderColor = Color.FromArgb(227, 224, 216);
+            btnTeclaT.EnteredColor = Color.FromArgb(227, 224, 216);
+            btnTeclaT.Font = new Font("Microsoft Sans Serif", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btnTeclaT.Image = null;
+            btnTeclaT.ImageAlign = ContentAlignment.MiddleLeft;
+            btnTeclaT.InactiveColor = Color.FromArgb(227, 224, 216);
+            btnTeclaT.Location = new Point(471, 384);
+            btnTeclaT.Name = "btnTeclaT";
+            btnTeclaT.PressedBorderColor = Color.FromArgb(165, 37, 37);
+            btnTeclaT.PressedColor = Color.FromArgb(165, 37, 37);
+            btnTeclaT.Size = new Size(35, 37);
+            btnTeclaT.TabIndex = 26;
+            btnTeclaT.Text = "T";
+            btnTeclaT.TextAlignment = StringAlignment.Center;
+            btnTeclaT.Click += Teclado;
+            // 
+            // btnTeclaY
+            // 
+            btnTeclaY.BackColor = Color.Transparent;
+            btnTeclaY.BorderColor = Color.FromArgb(227, 224, 216);
+            btnTeclaY.EnteredBorderColor = Color.FromArgb(227, 224, 216);
+            btnTeclaY.EnteredColor = Color.FromArgb(227, 224, 216);
+            btnTeclaY.Font = new Font("Microsoft Sans Serif", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btnTeclaY.Image = null;
+            btnTeclaY.ImageAlign = ContentAlignment.MiddleLeft;
+            btnTeclaY.InactiveColor = Color.FromArgb(227, 224, 216);
+            btnTeclaY.Location = new Point(512, 384);
+            btnTeclaY.Name = "btnTeclaY";
+            btnTeclaY.PressedBorderColor = Color.FromArgb(165, 37, 37);
+            btnTeclaY.PressedColor = Color.FromArgb(165, 37, 37);
+            btnTeclaY.Size = new Size(35, 37);
+            btnTeclaY.TabIndex = 27;
+            btnTeclaY.Text = "Y";
+            btnTeclaY.TextAlignment = StringAlignment.Center;
+            btnTeclaY.Click += Teclado;
+            // 
+            // btnTeclaU
+            // 
+            btnTeclaU.BackColor = Color.Transparent;
+            btnTeclaU.BorderColor = Color.FromArgb(227, 224, 216);
+            btnTeclaU.EnteredBorderColor = Color.FromArgb(227, 224, 216);
+            btnTeclaU.EnteredColor = Color.FromArgb(227, 224, 216);
+            btnTeclaU.Font = new Font("Microsoft Sans Serif", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btnTeclaU.Image = null;
+            btnTeclaU.ImageAlign = ContentAlignment.MiddleLeft;
+            btnTeclaU.InactiveColor = Color.FromArgb(227, 224, 216);
+            btnTeclaU.Location = new Point(553, 384);
+            btnTeclaU.Name = "btnTeclaU";
+            btnTeclaU.PressedBorderColor = Color.FromArgb(165, 37, 37);
+            btnTeclaU.PressedColor = Color.FromArgb(165, 37, 37);
+            btnTeclaU.Size = new Size(35, 37);
+            btnTeclaU.TabIndex = 28;
+            btnTeclaU.Text = "U";
+            btnTeclaU.TextAlignment = StringAlignment.Center;
+            btnTeclaU.Click += Teclado;
+            // 
+            // btnTeclaI
+            // 
+            btnTeclaI.BackColor = Color.Transparent;
+            btnTeclaI.BorderColor = Color.FromArgb(227, 224, 216);
+            btnTeclaI.EnteredBorderColor = Color.FromArgb(227, 224, 216);
+            btnTeclaI.EnteredColor = Color.FromArgb(227, 224, 216);
+            btnTeclaI.Font = new Font("Microsoft Sans Serif", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btnTeclaI.Image = null;
+            btnTeclaI.ImageAlign = ContentAlignment.MiddleLeft;
+            btnTeclaI.InactiveColor = Color.FromArgb(227, 224, 216);
+            btnTeclaI.Location = new Point(594, 384);
+            btnTeclaI.Name = "btnTeclaI";
+            btnTeclaI.PressedBorderColor = Color.FromArgb(165, 37, 37);
+            btnTeclaI.PressedColor = Color.FromArgb(165, 37, 37);
+            btnTeclaI.Size = new Size(35, 37);
+            btnTeclaI.TabIndex = 29;
+            btnTeclaI.Text = "I";
+            btnTeclaI.TextAlignment = StringAlignment.Center;
+            btnTeclaI.Click += Teclado;
+            // 
+            // btnTeclaO
+            // 
+            btnTeclaO.BackColor = Color.Transparent;
+            btnTeclaO.BorderColor = Color.FromArgb(227, 224, 216);
+            btnTeclaO.EnteredBorderColor = Color.FromArgb(227, 224, 216);
+            btnTeclaO.EnteredColor = Color.FromArgb(227, 224, 216);
+            btnTeclaO.Font = new Font("Microsoft Sans Serif", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btnTeclaO.Image = null;
+            btnTeclaO.ImageAlign = ContentAlignment.MiddleLeft;
+            btnTeclaO.InactiveColor = Color.FromArgb(227, 224, 216);
+            btnTeclaO.Location = new Point(635, 384);
+            btnTeclaO.Name = "btnTeclaO";
+            btnTeclaO.PressedBorderColor = Color.FromArgb(165, 37, 37);
+            btnTeclaO.PressedColor = Color.FromArgb(165, 37, 37);
+            btnTeclaO.Size = new Size(35, 37);
+            btnTeclaO.TabIndex = 30;
+            btnTeclaO.Text = "O";
+            btnTeclaO.TextAlignment = StringAlignment.Center;
+            btnTeclaO.Click += Teclado;
+            // 
+            // btnTeclaP
+            // 
+            btnTeclaP.BackColor = Color.Transparent;
+            btnTeclaP.BorderColor = Color.FromArgb(227, 224, 216);
+            btnTeclaP.EnteredBorderColor = Color.FromArgb(227, 224, 216);
+            btnTeclaP.EnteredColor = Color.FromArgb(227, 224, 216);
+            btnTeclaP.Font = new Font("Microsoft Sans Serif", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btnTeclaP.Image = null;
+            btnTeclaP.ImageAlign = ContentAlignment.MiddleLeft;
+            btnTeclaP.InactiveColor = Color.FromArgb(227, 224, 216);
+            btnTeclaP.Location = new Point(664, 382);
+            btnTeclaP.Name = "btnTeclaP";
+            btnTeclaP.PressedBorderColor = Color.FromArgb(165, 37, 37);
+            btnTeclaP.PressedColor = Color.FromArgb(165, 37, 37);
+            btnTeclaP.Size = new Size(35, 37);
+            btnTeclaP.TabIndex = 31;
+            btnTeclaP.Text = "P";
+            btnTeclaP.TextAlignment = StringAlignment.Center;
+            btnTeclaP.Click += Teclado;
+            // 
+            // btnTeclaL
+            // 
+            btnTeclaL.BackColor = Color.Transparent;
+            btnTeclaL.BorderColor = Color.FromArgb(227, 224, 216);
+            btnTeclaL.EnteredBorderColor = Color.FromArgb(227, 224, 216);
+            btnTeclaL.EnteredColor = Color.FromArgb(227, 224, 216);
+            btnTeclaL.Font = new Font("Microsoft Sans Serif", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btnTeclaL.Image = null;
+            btnTeclaL.ImageAlign = ContentAlignment.MiddleLeft;
+            btnTeclaL.InactiveColor = Color.FromArgb(227, 224, 216);
+            btnTeclaL.Location = new Point(654, 427);
+            btnTeclaL.Name = "btnTeclaL";
+            btnTeclaL.PressedBorderColor = Color.FromArgb(165, 37, 37);
+            btnTeclaL.PressedColor = Color.FromArgb(165, 37, 37);
+            btnTeclaL.Size = new Size(35, 37);
+            btnTeclaL.TabIndex = 40;
+            btnTeclaL.Text = "L";
+            btnTeclaL.TextAlignment = StringAlignment.Center;
+            btnTeclaL.Click += Teclado;
+            // 
+            // btnTeclaK
+            // 
+            btnTeclaK.BackColor = Color.Transparent;
+            btnTeclaK.BorderColor = Color.FromArgb(227, 224, 216);
+            btnTeclaK.EnteredBorderColor = Color.FromArgb(227, 224, 216);
+            btnTeclaK.EnteredColor = Color.FromArgb(227, 224, 216);
+            btnTeclaK.Font = new Font("Microsoft Sans Serif", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btnTeclaK.Image = null;
+            btnTeclaK.ImageAlign = ContentAlignment.MiddleLeft;
+            btnTeclaK.InactiveColor = Color.FromArgb(227, 224, 216);
+            btnTeclaK.Location = new Point(613, 427);
+            btnTeclaK.Name = "btnTeclaK";
+            btnTeclaK.PressedBorderColor = Color.FromArgb(165, 37, 37);
+            btnTeclaK.PressedColor = Color.FromArgb(165, 37, 37);
+            btnTeclaK.Size = new Size(35, 37);
+            btnTeclaK.TabIndex = 39;
+            btnTeclaK.Text = "K";
+            btnTeclaK.TextAlignment = StringAlignment.Center;
+            btnTeclaK.Click += Teclado;
+            // 
+            // btnTeclaJ
+            // 
+            btnTeclaJ.BackColor = Color.Transparent;
+            btnTeclaJ.BorderColor = Color.FromArgb(227, 224, 216);
+            btnTeclaJ.EnteredBorderColor = Color.FromArgb(227, 224, 216);
+            btnTeclaJ.EnteredColor = Color.FromArgb(227, 224, 216);
+            btnTeclaJ.Font = new Font("Microsoft Sans Serif", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btnTeclaJ.Image = null;
+            btnTeclaJ.ImageAlign = ContentAlignment.MiddleLeft;
+            btnTeclaJ.InactiveColor = Color.FromArgb(227, 224, 216);
+            btnTeclaJ.Location = new Point(572, 427);
+            btnTeclaJ.Name = "btnTeclaJ";
+            btnTeclaJ.PressedBorderColor = Color.FromArgb(165, 37, 37);
+            btnTeclaJ.PressedColor = Color.FromArgb(165, 37, 37);
+            btnTeclaJ.Size = new Size(35, 37);
+            btnTeclaJ.TabIndex = 38;
+            btnTeclaJ.Text = "J";
+            btnTeclaJ.TextAlignment = StringAlignment.Center;
+            btnTeclaJ.Click += Teclado;
+            // 
+            // btnTeclaH
+            // 
+            btnTeclaH.BackColor = Color.Transparent;
+            btnTeclaH.BorderColor = Color.FromArgb(227, 224, 216);
+            btnTeclaH.EnteredBorderColor = Color.FromArgb(227, 224, 216);
+            btnTeclaH.EnteredColor = Color.FromArgb(227, 224, 216);
+            btnTeclaH.Font = new Font("Microsoft Sans Serif", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btnTeclaH.Image = null;
+            btnTeclaH.ImageAlign = ContentAlignment.MiddleLeft;
+            btnTeclaH.InactiveColor = Color.FromArgb(227, 224, 216);
+            btnTeclaH.Location = new Point(531, 427);
+            btnTeclaH.Name = "btnTeclaH";
+            btnTeclaH.PressedBorderColor = Color.FromArgb(165, 37, 37);
+            btnTeclaH.PressedColor = Color.FromArgb(165, 37, 37);
+            btnTeclaH.Size = new Size(35, 37);
+            btnTeclaH.TabIndex = 37;
+            btnTeclaH.Text = "H";
+            btnTeclaH.TextAlignment = StringAlignment.Center;
+            btnTeclaH.Click += Teclado;
+            // 
+            // btnTeclaG
+            // 
+            btnTeclaG.BackColor = Color.Transparent;
+            btnTeclaG.BorderColor = Color.FromArgb(227, 224, 216);
+            btnTeclaG.EnteredBorderColor = Color.FromArgb(227, 224, 216);
+            btnTeclaG.EnteredColor = Color.FromArgb(227, 224, 216);
+            btnTeclaG.Font = new Font("Microsoft Sans Serif", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btnTeclaG.Image = null;
+            btnTeclaG.ImageAlign = ContentAlignment.MiddleLeft;
+            btnTeclaG.InactiveColor = Color.FromArgb(227, 224, 216);
+            btnTeclaG.Location = new Point(490, 427);
+            btnTeclaG.Name = "btnTeclaG";
+            btnTeclaG.PressedBorderColor = Color.FromArgb(165, 37, 37);
+            btnTeclaG.PressedColor = Color.FromArgb(165, 37, 37);
+            btnTeclaG.Size = new Size(35, 37);
+            btnTeclaG.TabIndex = 36;
+            btnTeclaG.Text = "G";
+            btnTeclaG.TextAlignment = StringAlignment.Center;
+            btnTeclaG.Click += Teclado;
+            // 
+            // btnTeclaF
+            // 
+            btnTeclaF.BackColor = Color.Transparent;
+            btnTeclaF.BorderColor = Color.FromArgb(227, 224, 216);
+            btnTeclaF.EnteredBorderColor = Color.FromArgb(227, 224, 216);
+            btnTeclaF.EnteredColor = Color.FromArgb(227, 224, 216);
+            btnTeclaF.Font = new Font("Microsoft Sans Serif", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btnTeclaF.Image = null;
+            btnTeclaF.ImageAlign = ContentAlignment.MiddleLeft;
+            btnTeclaF.InactiveColor = Color.FromArgb(227, 224, 216);
+            btnTeclaF.Location = new Point(449, 427);
+            btnTeclaF.Name = "btnTeclaF";
+            btnTeclaF.PressedBorderColor = Color.FromArgb(165, 37, 37);
+            btnTeclaF.PressedColor = Color.FromArgb(165, 37, 37);
+            btnTeclaF.Size = new Size(35, 37);
+            btnTeclaF.TabIndex = 35;
+            btnTeclaF.Text = "F";
+            btnTeclaF.TextAlignment = StringAlignment.Center;
+            btnTeclaF.Click += Teclado;
+            // 
+            // btnTeclaD
+            // 
+            btnTeclaD.BackColor = Color.Transparent;
+            btnTeclaD.BorderColor = Color.FromArgb(227, 224, 216);
+            btnTeclaD.EnteredBorderColor = Color.FromArgb(227, 224, 216);
+            btnTeclaD.EnteredColor = Color.FromArgb(227, 224, 216);
+            btnTeclaD.Font = new Font("Microsoft Sans Serif", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btnTeclaD.Image = null;
+            btnTeclaD.ImageAlign = ContentAlignment.MiddleLeft;
+            btnTeclaD.InactiveColor = Color.FromArgb(227, 224, 216);
+            btnTeclaD.Location = new Point(408, 427);
+            btnTeclaD.Name = "btnTeclaD";
+            btnTeclaD.PressedBorderColor = Color.FromArgb(165, 37, 37);
+            btnTeclaD.PressedColor = Color.FromArgb(165, 37, 37);
+            btnTeclaD.Size = new Size(35, 37);
+            btnTeclaD.TabIndex = 34;
+            btnTeclaD.Text = "D";
+            btnTeclaD.TextAlignment = StringAlignment.Center;
+            btnTeclaD.Click += Teclado;
+            // 
+            // btnTeclaS
+            // 
+            btnTeclaS.BackColor = Color.Transparent;
+            btnTeclaS.BorderColor = Color.FromArgb(227, 224, 216);
+            btnTeclaS.EnteredBorderColor = Color.FromArgb(227, 224, 216);
+            btnTeclaS.EnteredColor = Color.FromArgb(227, 224, 216);
+            btnTeclaS.Font = new Font("Microsoft Sans Serif", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btnTeclaS.Image = null;
+            btnTeclaS.ImageAlign = ContentAlignment.MiddleLeft;
+            btnTeclaS.InactiveColor = Color.FromArgb(227, 224, 216);
+            btnTeclaS.Location = new Point(367, 427);
+            btnTeclaS.Name = "btnTeclaS";
+            btnTeclaS.PressedBorderColor = Color.FromArgb(165, 37, 37);
+            btnTeclaS.PressedColor = Color.FromArgb(165, 37, 37);
+            btnTeclaS.Size = new Size(35, 37);
+            btnTeclaS.TabIndex = 33;
+            btnTeclaS.Text = "S";
+            btnTeclaS.TextAlignment = StringAlignment.Center;
+            btnTeclaS.Click += Teclado;
+            // 
+            // btnTeclaA
+            // 
+            btnTeclaA.BackColor = Color.Transparent;
+            btnTeclaA.BorderColor = Color.FromArgb(227, 224, 216);
+            btnTeclaA.EnteredBorderColor = Color.FromArgb(227, 224, 216);
+            btnTeclaA.EnteredColor = Color.FromArgb(227, 224, 216);
+            btnTeclaA.Font = new Font("Microsoft Sans Serif", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btnTeclaA.Image = null;
+            btnTeclaA.ImageAlign = ContentAlignment.MiddleLeft;
+            btnTeclaA.InactiveColor = Color.FromArgb(227, 224, 216);
+            btnTeclaA.Location = new Point(326, 427);
+            btnTeclaA.Name = "btnTeclaA";
+            btnTeclaA.PressedBorderColor = Color.FromArgb(165, 37, 37);
+            btnTeclaA.PressedColor = Color.FromArgb(165, 37, 37);
+            btnTeclaA.Size = new Size(35, 37);
+            btnTeclaA.TabIndex = 32;
+            btnTeclaA.Text = "A";
+            btnTeclaA.TextAlignment = StringAlignment.Center;
+            btnTeclaA.Click += Teclado;
+            // 
+            // btnEnter
+            // 
+            btnEnter.BackColor = Color.Transparent;
+            btnEnter.BorderColor = Color.FromArgb(227, 224, 216);
+            btnEnter.EnteredBorderColor = Color.FromArgb(227, 224, 216);
+            btnEnter.EnteredColor = Color.FromArgb(227, 224, 216);
+            btnEnter.Font = new Font("Microsoft Sans Serif", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btnEnter.Image = null;
+            btnEnter.ImageAlign = ContentAlignment.MiddleLeft;
+            btnEnter.InactiveColor = Color.FromArgb(227, 224, 216);
+            btnEnter.Location = new Point(763, 251);
+            btnEnter.Name = "btnEnter";
+            btnEnter.PressedBorderColor = Color.FromArgb(165, 37, 37);
+            btnEnter.PressedColor = Color.FromArgb(165, 37, 37);
+            btnEnter.Size = new Size(70, 37);
+            btnEnter.TabIndex = 41;
+            btnEnter.Text = "Enter";
+            btnEnter.TextAlignment = StringAlignment.Center;
+            btnEnter.Click += btnEnter_Click_1;
+            // 
+            // btnApagar
+            // 
+            btnApagar.BackColor = Color.Transparent;
+            btnApagar.BorderColor = Color.FromArgb(227, 224, 216);
+            btnApagar.EnteredBorderColor = Color.FromArgb(227, 224, 216);
+            btnApagar.EnteredColor = Color.FromArgb(227, 224, 216);
+            btnApagar.Font = new Font("Microsoft Sans Serif", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btnApagar.Image = null;
+            btnApagar.ImageAlign = ContentAlignment.MiddleLeft;
+            btnApagar.InactiveColor = Color.FromArgb(227, 224, 216);
+            btnApagar.Location = new Point(763, 294);
+            btnApagar.Name = "btnApagar";
+            btnApagar.PressedBorderColor = Color.FromArgb(165, 37, 37);
+            btnApagar.PressedColor = Color.FromArgb(165, 37, 37);
+            btnApagar.Size = new Size(36, 37);
+            btnApagar.TabIndex = 42;
+            btnApagar.Text = "⌫";
+            btnApagar.TextAlignment = StringAlignment.Center;
+            // 
+            // btnTeclaM
+            // 
+            btnTeclaM.BackColor = Color.Transparent;
+            btnTeclaM.BorderColor = Color.FromArgb(227, 224, 216);
+            btnTeclaM.EnteredBorderColor = Color.FromArgb(227, 224, 216);
+            btnTeclaM.EnteredColor = Color.FromArgb(227, 224, 216);
+            btnTeclaM.Font = new Font("Microsoft Sans Serif", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btnTeclaM.Image = null;
+            btnTeclaM.ImageAlign = ContentAlignment.MiddleLeft;
+            btnTeclaM.InactiveColor = Color.FromArgb(227, 224, 216);
+            btnTeclaM.Location = new Point(594, 470);
+            btnTeclaM.Name = "btnTeclaM";
+            btnTeclaM.PressedBorderColor = Color.FromArgb(165, 37, 37);
+            btnTeclaM.PressedColor = Color.FromArgb(165, 37, 37);
+            btnTeclaM.Size = new Size(35, 37);
+            btnTeclaM.TabIndex = 51;
+            btnTeclaM.Text = "O";
+            btnTeclaM.TextAlignment = StringAlignment.Center;
+            btnTeclaM.Click += Teclado;
+            // 
+            // btnTeclaN
+            // 
+            btnTeclaN.BackColor = Color.Transparent;
+            btnTeclaN.BorderColor = Color.FromArgb(227, 224, 216);
+            btnTeclaN.EnteredBorderColor = Color.FromArgb(227, 224, 216);
+            btnTeclaN.EnteredColor = Color.FromArgb(227, 224, 216);
+            btnTeclaN.Font = new Font("Microsoft Sans Serif", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btnTeclaN.Image = null;
+            btnTeclaN.ImageAlign = ContentAlignment.MiddleLeft;
+            btnTeclaN.InactiveColor = Color.FromArgb(227, 224, 216);
+            btnTeclaN.Location = new Point(553, 470);
+            btnTeclaN.Name = "btnTeclaN";
+            btnTeclaN.PressedBorderColor = Color.FromArgb(165, 37, 37);
+            btnTeclaN.PressedColor = Color.FromArgb(165, 37, 37);
+            btnTeclaN.Size = new Size(35, 37);
+            btnTeclaN.TabIndex = 50;
+            btnTeclaN.Text = "N";
+            btnTeclaN.TextAlignment = StringAlignment.Center;
+            btnTeclaN.Click += Teclado;
+            // 
+            // btnTeclaB
+            // 
+            btnTeclaB.BackColor = Color.Transparent;
+            btnTeclaB.BorderColor = Color.FromArgb(227, 224, 216);
+            btnTeclaB.EnteredBorderColor = Color.FromArgb(227, 224, 216);
+            btnTeclaB.EnteredColor = Color.FromArgb(227, 224, 216);
+            btnTeclaB.Font = new Font("Microsoft Sans Serif", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btnTeclaB.Image = null;
+            btnTeclaB.ImageAlign = ContentAlignment.MiddleLeft;
+            btnTeclaB.InactiveColor = Color.FromArgb(227, 224, 216);
+            btnTeclaB.Location = new Point(512, 470);
+            btnTeclaB.Name = "btnTeclaB";
+            btnTeclaB.PressedBorderColor = Color.FromArgb(165, 37, 37);
+            btnTeclaB.PressedColor = Color.FromArgb(165, 37, 37);
+            btnTeclaB.Size = new Size(35, 37);
+            btnTeclaB.TabIndex = 49;
+            btnTeclaB.Text = "B";
+            btnTeclaB.TextAlignment = StringAlignment.Center;
+            btnTeclaB.Click += Teclado;
+            // 
+            // btnTeclaV
+            // 
+            btnTeclaV.BackColor = Color.Transparent;
+            btnTeclaV.BorderColor = Color.FromArgb(227, 224, 216);
+            btnTeclaV.EnteredBorderColor = Color.FromArgb(227, 224, 216);
+            btnTeclaV.EnteredColor = Color.FromArgb(227, 224, 216);
+            btnTeclaV.Font = new Font("Microsoft Sans Serif", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btnTeclaV.Image = null;
+            btnTeclaV.ImageAlign = ContentAlignment.MiddleLeft;
+            btnTeclaV.InactiveColor = Color.FromArgb(227, 224, 216);
+            btnTeclaV.Location = new Point(471, 470);
+            btnTeclaV.Name = "btnTeclaV";
+            btnTeclaV.PressedBorderColor = Color.FromArgb(165, 37, 37);
+            btnTeclaV.PressedColor = Color.FromArgb(165, 37, 37);
+            btnTeclaV.Size = new Size(35, 37);
+            btnTeclaV.TabIndex = 48;
+            btnTeclaV.Text = "V";
+            btnTeclaV.TextAlignment = StringAlignment.Center;
+            btnTeclaV.Click += Teclado;
+            // 
+            // btnTeclaC
+            // 
+            btnTeclaC.BackColor = Color.Transparent;
+            btnTeclaC.BorderColor = Color.FromArgb(227, 224, 216);
+            btnTeclaC.EnteredBorderColor = Color.FromArgb(227, 224, 216);
+            btnTeclaC.EnteredColor = Color.FromArgb(227, 224, 216);
+            btnTeclaC.Font = new Font("Microsoft Sans Serif", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btnTeclaC.Image = null;
+            btnTeclaC.ImageAlign = ContentAlignment.MiddleLeft;
+            btnTeclaC.InactiveColor = Color.FromArgb(227, 224, 216);
+            btnTeclaC.Location = new Point(430, 470);
+            btnTeclaC.Name = "btnTeclaC";
+            btnTeclaC.PressedBorderColor = Color.FromArgb(165, 37, 37);
+            btnTeclaC.PressedColor = Color.FromArgb(165, 37, 37);
+            btnTeclaC.Size = new Size(35, 37);
+            btnTeclaC.TabIndex = 46;
+            btnTeclaC.Text = "C";
+            btnTeclaC.TextAlignment = StringAlignment.Center;
+            btnTeclaC.Click += Teclado;
+            // 
+            // btnTeclaX
+            // 
+            btnTeclaX.BackColor = Color.Transparent;
+            btnTeclaX.BorderColor = Color.FromArgb(227, 224, 216);
+            btnTeclaX.EnteredBorderColor = Color.FromArgb(227, 224, 216);
+            btnTeclaX.EnteredColor = Color.FromArgb(227, 224, 216);
+            btnTeclaX.Font = new Font("Microsoft Sans Serif", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btnTeclaX.Image = null;
+            btnTeclaX.ImageAlign = ContentAlignment.MiddleLeft;
+            btnTeclaX.InactiveColor = Color.FromArgb(227, 224, 216);
+            btnTeclaX.Location = new Point(389, 470);
+            btnTeclaX.Name = "btnTeclaX";
+            btnTeclaX.PressedBorderColor = Color.FromArgb(165, 37, 37);
+            btnTeclaX.PressedColor = Color.FromArgb(165, 37, 37);
+            btnTeclaX.Size = new Size(35, 37);
+            btnTeclaX.TabIndex = 45;
+            btnTeclaX.Text = "X";
+            btnTeclaX.TextAlignment = StringAlignment.Center;
+            btnTeclaX.Click += Teclado;
+            // 
+            // btnTeclaZ
+            // 
+            btnTeclaZ.BackColor = Color.Transparent;
+            btnTeclaZ.BorderColor = Color.FromArgb(227, 224, 216);
+            btnTeclaZ.EnteredBorderColor = Color.FromArgb(227, 224, 216);
+            btnTeclaZ.EnteredColor = Color.FromArgb(227, 224, 216);
+            btnTeclaZ.Font = new Font("Microsoft Sans Serif", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btnTeclaZ.Image = null;
+            btnTeclaZ.ImageAlign = ContentAlignment.MiddleLeft;
+            btnTeclaZ.InactiveColor = Color.FromArgb(227, 224, 216);
+            btnTeclaZ.Location = new Point(348, 470);
+            btnTeclaZ.Name = "btnTeclaZ";
+            btnTeclaZ.PressedBorderColor = Color.FromArgb(165, 37, 37);
+            btnTeclaZ.PressedColor = Color.FromArgb(165, 37, 37);
+            btnTeclaZ.Size = new Size(35, 37);
+            btnTeclaZ.TabIndex = 44;
+            btnTeclaZ.Text = "Z";
+            btnTeclaZ.TextAlignment = StringAlignment.Center;
+            btnTeclaZ.Click += Teclado;
+            // 
+            // btn11
+            // 
+            btn11.BackColor = Color.Transparent;
+            btn11.BorderColor = Color.FromArgb(227, 224, 216);
+            btn11.EnteredBorderColor = Color.FromArgb(227, 224, 216);
+            btn11.EnteredColor = Color.FromArgb(227, 224, 216);
+            btn11.Font = new Font("Microsoft Sans Serif", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btn11.Image = null;
+            btn11.ImageAlign = ContentAlignment.MiddleLeft;
+            btn11.InactiveColor = Color.FromArgb(227, 224, 216);
+            btn11.Location = new Point(16, 3);
+            btn11.Name = "btn11";
+            btn11.PressedBorderColor = Color.FromArgb(165, 37, 37);
+            btn11.PressedColor = Color.FromArgb(165, 37, 37);
+            btn11.Size = new Size(54, 44);
+            btn11.TabIndex = 60;
+            btn11.TextAlignment = StringAlignment.Center;
+            // 
+            // btn21
+            // 
+            btn21.BackColor = Color.Transparent;
+            btn21.BorderColor = Color.FromArgb(227, 224, 216);
+            btn21.EnteredBorderColor = Color.FromArgb(227, 224, 216);
+            btn21.EnteredColor = Color.FromArgb(227, 224, 216);
+            btn21.Font = new Font("Microsoft Sans Serif", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btn21.Image = null;
+            btn21.ImageAlign = ContentAlignment.MiddleLeft;
+            btn21.InactiveColor = Color.FromArgb(227, 224, 216);
+            btn21.Location = new Point(16, 53);
+            btn21.Name = "btn21";
+            btn21.PressedBorderColor = Color.FromArgb(165, 37, 37);
+            btn21.PressedColor = Color.FromArgb(165, 37, 37);
+            btn21.Size = new Size(54, 44);
+            btn21.TabIndex = 61;
+            btn21.TextAlignment = StringAlignment.Center;
+            // 
+            // btn31
+            // 
+            btn31.BackColor = Color.Transparent;
+            btn31.BorderColor = Color.FromArgb(227, 224, 216);
+            btn31.EnteredBorderColor = Color.FromArgb(227, 224, 216);
+            btn31.EnteredColor = Color.FromArgb(227, 224, 216);
+            btn31.Font = new Font("Microsoft Sans Serif", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btn31.Image = null;
+            btn31.ImageAlign = ContentAlignment.MiddleLeft;
+            btn31.InactiveColor = Color.FromArgb(227, 224, 216);
+            btn31.Location = new Point(16, 103);
+            btn31.Name = "btn31";
+            btn31.PressedBorderColor = Color.FromArgb(165, 37, 37);
+            btn31.PressedColor = Color.FromArgb(165, 37, 37);
+            btn31.Size = new Size(54, 44);
+            btn31.TabIndex = 62;
+            btn31.TextAlignment = StringAlignment.Center;
+            // 
+            // btn41
+            // 
+            btn41.BackColor = Color.Transparent;
+            btn41.BorderColor = Color.FromArgb(227, 224, 216);
+            btn41.EnteredBorderColor = Color.FromArgb(227, 224, 216);
+            btn41.EnteredColor = Color.FromArgb(227, 224, 216);
+            btn41.Font = new Font("Microsoft Sans Serif", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btn41.Image = null;
+            btn41.ImageAlign = ContentAlignment.MiddleLeft;
+            btn41.InactiveColor = Color.FromArgb(227, 224, 216);
+            btn41.Location = new Point(16, 153);
+            btn41.Name = "btn41";
+            btn41.PressedBorderColor = Color.FromArgb(165, 37, 37);
+            btn41.PressedColor = Color.FromArgb(165, 37, 37);
+            btn41.Size = new Size(54, 44);
+            btn41.TabIndex = 63;
+            btn41.TextAlignment = StringAlignment.Center;
+            // 
+            // btn51
+            // 
+            btn51.BackColor = Color.Transparent;
+            btn51.BorderColor = Color.FromArgb(227, 224, 216);
+            btn51.EnteredBorderColor = Color.FromArgb(227, 224, 216);
+            btn51.EnteredColor = Color.FromArgb(227, 224, 216);
+            btn51.Font = new Font("Microsoft Sans Serif", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btn51.Image = null;
+            btn51.ImageAlign = ContentAlignment.MiddleLeft;
+            btn51.InactiveColor = Color.FromArgb(227, 224, 216);
+            btn51.Location = new Point(16, 203);
+            btn51.Name = "btn51";
+            btn51.PressedBorderColor = Color.FromArgb(165, 37, 37);
+            btn51.PressedColor = Color.FromArgb(165, 37, 37);
+            btn51.Size = new Size(54, 44);
+            btn51.TabIndex = 64;
+            btn51.TextAlignment = StringAlignment.Center;
+            // 
+            // btn61
+            // 
+            btn61.BackColor = Color.Transparent;
+            btn61.BorderColor = Color.FromArgb(227, 224, 216);
+            btn61.EnteredBorderColor = Color.FromArgb(227, 224, 216);
+            btn61.EnteredColor = Color.FromArgb(227, 224, 216);
+            btn61.Font = new Font("Microsoft Sans Serif", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btn61.Image = null;
+            btn61.ImageAlign = ContentAlignment.MiddleLeft;
+            btn61.InactiveColor = Color.FromArgb(227, 224, 216);
+            btn61.Location = new Point(16, 253);
+            btn61.Name = "btn61";
+            btn61.PressedBorderColor = Color.FromArgb(165, 37, 37);
+            btn61.PressedColor = Color.FromArgb(165, 37, 37);
+            btn61.Size = new Size(54, 44);
+            btn61.TabIndex = 65;
+            btn61.TextAlignment = StringAlignment.Center;
+            // 
+            // btn62
+            // 
+            btn62.BackColor = Color.Transparent;
+            btn62.BorderColor = Color.FromArgb(227, 224, 216);
+            btn62.EnteredBorderColor = Color.FromArgb(227, 224, 216);
+            btn62.EnteredColor = Color.FromArgb(227, 224, 216);
+            btn62.Font = new Font("Microsoft Sans Serif", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btn62.Image = null;
+            btn62.ImageAlign = ContentAlignment.MiddleLeft;
+            btn62.InactiveColor = Color.FromArgb(227, 224, 216);
+            btn62.Location = new Point(76, 253);
+            btn62.Name = "btn62";
+            btn62.PressedBorderColor = Color.FromArgb(165, 37, 37);
+            btn62.PressedColor = Color.FromArgb(165, 37, 37);
+            btn62.Size = new Size(54, 44);
+            btn62.TabIndex = 71;
+            btn62.TextAlignment = StringAlignment.Center;
+            // 
+            // btn52
+            // 
+            btn52.BackColor = Color.Transparent;
+            btn52.BorderColor = Color.FromArgb(227, 224, 216);
+            btn52.EnteredBorderColor = Color.FromArgb(227, 224, 216);
+            btn52.EnteredColor = Color.FromArgb(227, 224, 216);
+            btn52.Font = new Font("Microsoft Sans Serif", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btn52.Image = null;
+            btn52.ImageAlign = ContentAlignment.MiddleLeft;
+            btn52.InactiveColor = Color.FromArgb(227, 224, 216);
+            btn52.Location = new Point(76, 203);
+            btn52.Name = "btn52";
+            btn52.PressedBorderColor = Color.FromArgb(165, 37, 37);
+            btn52.PressedColor = Color.FromArgb(165, 37, 37);
+            btn52.Size = new Size(54, 44);
+            btn52.TabIndex = 70;
+            btn52.TextAlignment = StringAlignment.Center;
+            // 
+            // btn42
+            // 
+            btn42.BackColor = Color.Transparent;
+            btn42.BorderColor = Color.FromArgb(227, 224, 216);
+            btn42.EnteredBorderColor = Color.FromArgb(227, 224, 216);
+            btn42.EnteredColor = Color.FromArgb(227, 224, 216);
+            btn42.Font = new Font("Microsoft Sans Serif", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btn42.Image = null;
+            btn42.ImageAlign = ContentAlignment.MiddleLeft;
+            btn42.InactiveColor = Color.FromArgb(227, 224, 216);
+            btn42.Location = new Point(76, 153);
+            btn42.Name = "btn42";
+            btn42.PressedBorderColor = Color.FromArgb(165, 37, 37);
+            btn42.PressedColor = Color.FromArgb(165, 37, 37);
+            btn42.Size = new Size(54, 44);
+            btn42.TabIndex = 69;
+            btn42.TextAlignment = StringAlignment.Center;
+            // 
+            // btn32
+            // 
+            btn32.BackColor = Color.Transparent;
+            btn32.BorderColor = Color.FromArgb(227, 224, 216);
+            btn32.EnteredBorderColor = Color.FromArgb(227, 224, 216);
+            btn32.EnteredColor = Color.FromArgb(227, 224, 216);
+            btn32.Font = new Font("Microsoft Sans Serif", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btn32.Image = null;
+            btn32.ImageAlign = ContentAlignment.MiddleLeft;
+            btn32.InactiveColor = Color.FromArgb(227, 224, 216);
+            btn32.Location = new Point(76, 103);
+            btn32.Name = "btn32";
+            btn32.PressedBorderColor = Color.FromArgb(165, 37, 37);
+            btn32.PressedColor = Color.FromArgb(165, 37, 37);
+            btn32.Size = new Size(54, 44);
+            btn32.TabIndex = 68;
+            btn32.TextAlignment = StringAlignment.Center;
+            // 
+            // btn22
+            // 
+            btn22.BackColor = Color.Transparent;
+            btn22.BorderColor = Color.FromArgb(227, 224, 216);
+            btn22.EnteredBorderColor = Color.FromArgb(227, 224, 216);
+            btn22.EnteredColor = Color.FromArgb(227, 224, 216);
+            btn22.Font = new Font("Microsoft Sans Serif", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btn22.Image = null;
+            btn22.ImageAlign = ContentAlignment.MiddleLeft;
+            btn22.InactiveColor = Color.FromArgb(227, 224, 216);
+            btn22.Location = new Point(76, 53);
+            btn22.Name = "btn22";
+            btn22.PressedBorderColor = Color.FromArgb(165, 37, 37);
+            btn22.PressedColor = Color.FromArgb(165, 37, 37);
+            btn22.Size = new Size(54, 44);
+            btn22.TabIndex = 67;
+            btn22.TextAlignment = StringAlignment.Center;
+            // 
+            // btn12
+            // 
+            btn12.BackColor = Color.Transparent;
+            btn12.BorderColor = Color.FromArgb(227, 224, 216);
+            btn12.EnteredBorderColor = Color.FromArgb(227, 224, 216);
+            btn12.EnteredColor = Color.FromArgb(227, 224, 216);
+            btn12.Font = new Font("Microsoft Sans Serif", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btn12.Image = null;
+            btn12.ImageAlign = ContentAlignment.MiddleLeft;
+            btn12.InactiveColor = Color.FromArgb(227, 224, 216);
+            btn12.Location = new Point(76, 3);
+            btn12.Name = "btn12";
+            btn12.PressedBorderColor = Color.FromArgb(165, 37, 37);
+            btn12.PressedColor = Color.FromArgb(165, 37, 37);
+            btn12.Size = new Size(54, 44);
+            btn12.TabIndex = 66;
+            btn12.TextAlignment = StringAlignment.Center;
             // 
             // button41
             // 
@@ -876,11 +879,11 @@
             button41.BorderColor = Color.FromArgb(227, 224, 216);
             button41.EnteredBorderColor = Color.FromArgb(227, 224, 216);
             button41.EnteredColor = Color.FromArgb(227, 224, 216);
-            button41.Font = new Font("IsaacGame", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            button41.Font = new Font("Microsoft Sans Serif", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
             button41.Image = null;
             button41.ImageAlign = ContentAlignment.MiddleLeft;
             button41.InactiveColor = Color.FromArgb(227, 224, 216);
-            button41.Location = new Point(458, 308);
+            button41.Location = new Point(136, 253);
             button41.Name = "button41";
             button41.PressedBorderColor = Color.FromArgb(165, 37, 37);
             button41.PressedColor = Color.FromArgb(165, 37, 37);
@@ -894,11 +897,11 @@
             button42.BorderColor = Color.FromArgb(227, 224, 216);
             button42.EnteredBorderColor = Color.FromArgb(227, 224, 216);
             button42.EnteredColor = Color.FromArgb(227, 224, 216);
-            button42.Font = new Font("IsaacGame", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            button42.Font = new Font("Microsoft Sans Serif", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
             button42.Image = null;
             button42.ImageAlign = ContentAlignment.MiddleLeft;
             button42.InactiveColor = Color.FromArgb(227, 224, 216);
-            button42.Location = new Point(458, 258);
+            button42.Location = new Point(136, 203);
             button42.Name = "button42";
             button42.PressedBorderColor = Color.FromArgb(165, 37, 37);
             button42.PressedColor = Color.FromArgb(165, 37, 37);
@@ -912,11 +915,11 @@
             button43.BorderColor = Color.FromArgb(227, 224, 216);
             button43.EnteredBorderColor = Color.FromArgb(227, 224, 216);
             button43.EnteredColor = Color.FromArgb(227, 224, 216);
-            button43.Font = new Font("IsaacGame", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            button43.Font = new Font("Microsoft Sans Serif", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
             button43.Image = null;
             button43.ImageAlign = ContentAlignment.MiddleLeft;
             button43.InactiveColor = Color.FromArgb(227, 224, 216);
-            button43.Location = new Point(458, 208);
+            button43.Location = new Point(136, 153);
             button43.Name = "button43";
             button43.PressedBorderColor = Color.FromArgb(165, 37, 37);
             button43.PressedColor = Color.FromArgb(165, 37, 37);
@@ -930,11 +933,11 @@
             button44.BorderColor = Color.FromArgb(227, 224, 216);
             button44.EnteredBorderColor = Color.FromArgb(227, 224, 216);
             button44.EnteredColor = Color.FromArgb(227, 224, 216);
-            button44.Font = new Font("IsaacGame", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            button44.Font = new Font("Microsoft Sans Serif", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
             button44.Image = null;
             button44.ImageAlign = ContentAlignment.MiddleLeft;
             button44.InactiveColor = Color.FromArgb(227, 224, 216);
-            button44.Location = new Point(458, 158);
+            button44.Location = new Point(136, 103);
             button44.Name = "button44";
             button44.PressedBorderColor = Color.FromArgb(165, 37, 37);
             button44.PressedColor = Color.FromArgb(165, 37, 37);
@@ -948,11 +951,11 @@
             button45.BorderColor = Color.FromArgb(227, 224, 216);
             button45.EnteredBorderColor = Color.FromArgb(227, 224, 216);
             button45.EnteredColor = Color.FromArgb(227, 224, 216);
-            button45.Font = new Font("IsaacGame", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            button45.Font = new Font("Microsoft Sans Serif", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
             button45.Image = null;
             button45.ImageAlign = ContentAlignment.MiddleLeft;
             button45.InactiveColor = Color.FromArgb(227, 224, 216);
-            button45.Location = new Point(458, 108);
+            button45.Location = new Point(136, 53);
             button45.Name = "button45";
             button45.PressedBorderColor = Color.FromArgb(165, 37, 37);
             button45.PressedColor = Color.FromArgb(165, 37, 37);
@@ -966,11 +969,11 @@
             button46.BorderColor = Color.FromArgb(227, 224, 216);
             button46.EnteredBorderColor = Color.FromArgb(227, 224, 216);
             button46.EnteredColor = Color.FromArgb(227, 224, 216);
-            button46.Font = new Font("IsaacGame", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            button46.Font = new Font("Microsoft Sans Serif", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
             button46.Image = null;
             button46.ImageAlign = ContentAlignment.MiddleLeft;
             button46.InactiveColor = Color.FromArgb(227, 224, 216);
-            button46.Location = new Point(458, 58);
+            button46.Location = new Point(136, 3);
             button46.Name = "button46";
             button46.PressedBorderColor = Color.FromArgb(165, 37, 37);
             button46.PressedColor = Color.FromArgb(165, 37, 37);
@@ -978,329 +981,329 @@
             button46.TabIndex = 72;
             button46.TextAlignment = StringAlignment.Center;
             // 
-            // button47
+            // btn63
             // 
-            button47.BackColor = Color.Transparent;
-            button47.BorderColor = Color.FromArgb(227, 224, 216);
-            button47.EnteredBorderColor = Color.FromArgb(227, 224, 216);
-            button47.EnteredColor = Color.FromArgb(227, 224, 216);
-            button47.Font = new Font("IsaacGame", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            button47.Image = null;
-            button47.ImageAlign = ContentAlignment.MiddleLeft;
-            button47.InactiveColor = Color.FromArgb(227, 224, 216);
-            button47.Location = new Point(458, 308);
-            button47.Name = "button47";
-            button47.PressedBorderColor = Color.FromArgb(165, 37, 37);
-            button47.PressedColor = Color.FromArgb(165, 37, 37);
-            button47.Size = new Size(54, 44);
-            button47.TabIndex = 83;
-            button47.TextAlignment = StringAlignment.Center;
+            btn63.BackColor = Color.Transparent;
+            btn63.BorderColor = Color.FromArgb(227, 224, 216);
+            btn63.EnteredBorderColor = Color.FromArgb(227, 224, 216);
+            btn63.EnteredColor = Color.FromArgb(227, 224, 216);
+            btn63.Font = new Font("Microsoft Sans Serif", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btn63.Image = null;
+            btn63.ImageAlign = ContentAlignment.MiddleLeft;
+            btn63.InactiveColor = Color.FromArgb(227, 224, 216);
+            btn63.Location = new Point(136, 253);
+            btn63.Name = "btn63";
+            btn63.PressedBorderColor = Color.FromArgb(165, 37, 37);
+            btn63.PressedColor = Color.FromArgb(165, 37, 37);
+            btn63.Size = new Size(54, 44);
+            btn63.TabIndex = 83;
+            btn63.TextAlignment = StringAlignment.Center;
             // 
-            // button48
+            // btn53
             // 
-            button48.BackColor = Color.Transparent;
-            button48.BorderColor = Color.FromArgb(227, 224, 216);
-            button48.EnteredBorderColor = Color.FromArgb(227, 224, 216);
-            button48.EnteredColor = Color.FromArgb(227, 224, 216);
-            button48.Font = new Font("IsaacGame", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            button48.Image = null;
-            button48.ImageAlign = ContentAlignment.MiddleLeft;
-            button48.InactiveColor = Color.FromArgb(227, 224, 216);
-            button48.Location = new Point(458, 258);
-            button48.Name = "button48";
-            button48.PressedBorderColor = Color.FromArgb(165, 37, 37);
-            button48.PressedColor = Color.FromArgb(165, 37, 37);
-            button48.Size = new Size(54, 44);
-            button48.TabIndex = 82;
-            button48.TextAlignment = StringAlignment.Center;
+            btn53.BackColor = Color.Transparent;
+            btn53.BorderColor = Color.FromArgb(227, 224, 216);
+            btn53.EnteredBorderColor = Color.FromArgb(227, 224, 216);
+            btn53.EnteredColor = Color.FromArgb(227, 224, 216);
+            btn53.Font = new Font("Microsoft Sans Serif", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btn53.Image = null;
+            btn53.ImageAlign = ContentAlignment.MiddleLeft;
+            btn53.InactiveColor = Color.FromArgb(227, 224, 216);
+            btn53.Location = new Point(136, 203);
+            btn53.Name = "btn53";
+            btn53.PressedBorderColor = Color.FromArgb(165, 37, 37);
+            btn53.PressedColor = Color.FromArgb(165, 37, 37);
+            btn53.Size = new Size(54, 44);
+            btn53.TabIndex = 82;
+            btn53.TextAlignment = StringAlignment.Center;
             // 
-            // button49
+            // btn43
             // 
-            button49.BackColor = Color.Transparent;
-            button49.BorderColor = Color.FromArgb(227, 224, 216);
-            button49.EnteredBorderColor = Color.FromArgb(227, 224, 216);
-            button49.EnteredColor = Color.FromArgb(227, 224, 216);
-            button49.Font = new Font("IsaacGame", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            button49.Image = null;
-            button49.ImageAlign = ContentAlignment.MiddleLeft;
-            button49.InactiveColor = Color.FromArgb(227, 224, 216);
-            button49.Location = new Point(458, 208);
-            button49.Name = "button49";
-            button49.PressedBorderColor = Color.FromArgb(165, 37, 37);
-            button49.PressedColor = Color.FromArgb(165, 37, 37);
-            button49.Size = new Size(54, 44);
-            button49.TabIndex = 81;
-            button49.TextAlignment = StringAlignment.Center;
+            btn43.BackColor = Color.Transparent;
+            btn43.BorderColor = Color.FromArgb(227, 224, 216);
+            btn43.EnteredBorderColor = Color.FromArgb(227, 224, 216);
+            btn43.EnteredColor = Color.FromArgb(227, 224, 216);
+            btn43.Font = new Font("Microsoft Sans Serif", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btn43.Image = null;
+            btn43.ImageAlign = ContentAlignment.MiddleLeft;
+            btn43.InactiveColor = Color.FromArgb(227, 224, 216);
+            btn43.Location = new Point(136, 153);
+            btn43.Name = "btn43";
+            btn43.PressedBorderColor = Color.FromArgb(165, 37, 37);
+            btn43.PressedColor = Color.FromArgb(165, 37, 37);
+            btn43.Size = new Size(54, 44);
+            btn43.TabIndex = 81;
+            btn43.TextAlignment = StringAlignment.Center;
             // 
-            // button50
+            // btn33
             // 
-            button50.BackColor = Color.Transparent;
-            button50.BorderColor = Color.FromArgb(227, 224, 216);
-            button50.EnteredBorderColor = Color.FromArgb(227, 224, 216);
-            button50.EnteredColor = Color.FromArgb(227, 224, 216);
-            button50.Font = new Font("IsaacGame", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            button50.Image = null;
-            button50.ImageAlign = ContentAlignment.MiddleLeft;
-            button50.InactiveColor = Color.FromArgb(227, 224, 216);
-            button50.Location = new Point(458, 158);
-            button50.Name = "button50";
-            button50.PressedBorderColor = Color.FromArgb(165, 37, 37);
-            button50.PressedColor = Color.FromArgb(165, 37, 37);
-            button50.Size = new Size(54, 44);
-            button50.TabIndex = 80;
-            button50.TextAlignment = StringAlignment.Center;
+            btn33.BackColor = Color.Transparent;
+            btn33.BorderColor = Color.FromArgb(227, 224, 216);
+            btn33.EnteredBorderColor = Color.FromArgb(227, 224, 216);
+            btn33.EnteredColor = Color.FromArgb(227, 224, 216);
+            btn33.Font = new Font("Microsoft Sans Serif", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btn33.Image = null;
+            btn33.ImageAlign = ContentAlignment.MiddleLeft;
+            btn33.InactiveColor = Color.FromArgb(227, 224, 216);
+            btn33.Location = new Point(136, 103);
+            btn33.Name = "btn33";
+            btn33.PressedBorderColor = Color.FromArgb(165, 37, 37);
+            btn33.PressedColor = Color.FromArgb(165, 37, 37);
+            btn33.Size = new Size(54, 44);
+            btn33.TabIndex = 80;
+            btn33.TextAlignment = StringAlignment.Center;
             // 
-            // button51
+            // btn23
             // 
-            button51.BackColor = Color.Transparent;
-            button51.BorderColor = Color.FromArgb(227, 224, 216);
-            button51.EnteredBorderColor = Color.FromArgb(227, 224, 216);
-            button51.EnteredColor = Color.FromArgb(227, 224, 216);
-            button51.Font = new Font("IsaacGame", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            button51.Image = null;
-            button51.ImageAlign = ContentAlignment.MiddleLeft;
-            button51.InactiveColor = Color.FromArgb(227, 224, 216);
-            button51.Location = new Point(458, 108);
-            button51.Name = "button51";
-            button51.PressedBorderColor = Color.FromArgb(165, 37, 37);
-            button51.PressedColor = Color.FromArgb(165, 37, 37);
-            button51.Size = new Size(54, 44);
-            button51.TabIndex = 79;
-            button51.TextAlignment = StringAlignment.Center;
+            btn23.BackColor = Color.Transparent;
+            btn23.BorderColor = Color.FromArgb(227, 224, 216);
+            btn23.EnteredBorderColor = Color.FromArgb(227, 224, 216);
+            btn23.EnteredColor = Color.FromArgb(227, 224, 216);
+            btn23.Font = new Font("Microsoft Sans Serif", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btn23.Image = null;
+            btn23.ImageAlign = ContentAlignment.MiddleLeft;
+            btn23.InactiveColor = Color.FromArgb(227, 224, 216);
+            btn23.Location = new Point(136, 53);
+            btn23.Name = "btn23";
+            btn23.PressedBorderColor = Color.FromArgb(165, 37, 37);
+            btn23.PressedColor = Color.FromArgb(165, 37, 37);
+            btn23.Size = new Size(54, 44);
+            btn23.TabIndex = 79;
+            btn23.TextAlignment = StringAlignment.Center;
             // 
-            // button52
+            // btn13
             // 
-            button52.BackColor = Color.Transparent;
-            button52.BorderColor = Color.FromArgb(227, 224, 216);
-            button52.EnteredBorderColor = Color.FromArgb(227, 224, 216);
-            button52.EnteredColor = Color.FromArgb(227, 224, 216);
-            button52.Font = new Font("IsaacGame", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            button52.Image = null;
-            button52.ImageAlign = ContentAlignment.MiddleLeft;
-            button52.InactiveColor = Color.FromArgb(227, 224, 216);
-            button52.Location = new Point(458, 58);
-            button52.Name = "button52";
-            button52.PressedBorderColor = Color.FromArgb(165, 37, 37);
-            button52.PressedColor = Color.FromArgb(165, 37, 37);
-            button52.Size = new Size(54, 44);
-            button52.TabIndex = 78;
-            button52.TextAlignment = StringAlignment.Center;
+            btn13.BackColor = Color.Transparent;
+            btn13.BorderColor = Color.FromArgb(227, 224, 216);
+            btn13.EnteredBorderColor = Color.FromArgb(227, 224, 216);
+            btn13.EnteredColor = Color.FromArgb(227, 224, 216);
+            btn13.Font = new Font("Microsoft Sans Serif", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btn13.Image = null;
+            btn13.ImageAlign = ContentAlignment.MiddleLeft;
+            btn13.InactiveColor = Color.FromArgb(227, 224, 216);
+            btn13.Location = new Point(136, 3);
+            btn13.Name = "btn13";
+            btn13.PressedBorderColor = Color.FromArgb(165, 37, 37);
+            btn13.PressedColor = Color.FromArgb(165, 37, 37);
+            btn13.Size = new Size(54, 44);
+            btn13.TabIndex = 78;
+            btn13.TextAlignment = StringAlignment.Center;
             // 
-            // button53
+            // btn64
             // 
-            button53.BackColor = Color.Transparent;
-            button53.BorderColor = Color.FromArgb(227, 224, 216);
-            button53.EnteredBorderColor = Color.FromArgb(227, 224, 216);
-            button53.EnteredColor = Color.FromArgb(227, 224, 216);
-            button53.Font = new Font("IsaacGame", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            button53.Image = null;
-            button53.ImageAlign = ContentAlignment.MiddleLeft;
-            button53.InactiveColor = Color.FromArgb(227, 224, 216);
-            button53.Location = new Point(518, 308);
-            button53.Name = "button53";
-            button53.PressedBorderColor = Color.FromArgb(165, 37, 37);
-            button53.PressedColor = Color.FromArgb(165, 37, 37);
-            button53.Size = new Size(54, 44);
-            button53.TabIndex = 89;
-            button53.TextAlignment = StringAlignment.Center;
+            btn64.BackColor = Color.Transparent;
+            btn64.BorderColor = Color.FromArgb(227, 224, 216);
+            btn64.EnteredBorderColor = Color.FromArgb(227, 224, 216);
+            btn64.EnteredColor = Color.FromArgb(227, 224, 216);
+            btn64.Font = new Font("Microsoft Sans Serif", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btn64.Image = null;
+            btn64.ImageAlign = ContentAlignment.MiddleLeft;
+            btn64.InactiveColor = Color.FromArgb(227, 224, 216);
+            btn64.Location = new Point(196, 253);
+            btn64.Name = "btn64";
+            btn64.PressedBorderColor = Color.FromArgb(165, 37, 37);
+            btn64.PressedColor = Color.FromArgb(165, 37, 37);
+            btn64.Size = new Size(54, 44);
+            btn64.TabIndex = 89;
+            btn64.TextAlignment = StringAlignment.Center;
             // 
-            // button54
+            // btn54
             // 
-            button54.BackColor = Color.Transparent;
-            button54.BorderColor = Color.FromArgb(227, 224, 216);
-            button54.EnteredBorderColor = Color.FromArgb(227, 224, 216);
-            button54.EnteredColor = Color.FromArgb(227, 224, 216);
-            button54.Font = new Font("IsaacGame", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            button54.Image = null;
-            button54.ImageAlign = ContentAlignment.MiddleLeft;
-            button54.InactiveColor = Color.FromArgb(227, 224, 216);
-            button54.Location = new Point(518, 258);
-            button54.Name = "button54";
-            button54.PressedBorderColor = Color.FromArgb(165, 37, 37);
-            button54.PressedColor = Color.FromArgb(165, 37, 37);
-            button54.Size = new Size(54, 44);
-            button54.TabIndex = 88;
-            button54.TextAlignment = StringAlignment.Center;
+            btn54.BackColor = Color.Transparent;
+            btn54.BorderColor = Color.FromArgb(227, 224, 216);
+            btn54.EnteredBorderColor = Color.FromArgb(227, 224, 216);
+            btn54.EnteredColor = Color.FromArgb(227, 224, 216);
+            btn54.Font = new Font("Microsoft Sans Serif", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btn54.Image = null;
+            btn54.ImageAlign = ContentAlignment.MiddleLeft;
+            btn54.InactiveColor = Color.FromArgb(227, 224, 216);
+            btn54.Location = new Point(196, 203);
+            btn54.Name = "btn54";
+            btn54.PressedBorderColor = Color.FromArgb(165, 37, 37);
+            btn54.PressedColor = Color.FromArgb(165, 37, 37);
+            btn54.Size = new Size(54, 44);
+            btn54.TabIndex = 88;
+            btn54.TextAlignment = StringAlignment.Center;
             // 
-            // button55
+            // btn44
             // 
-            button55.BackColor = Color.Transparent;
-            button55.BorderColor = Color.FromArgb(227, 224, 216);
-            button55.EnteredBorderColor = Color.FromArgb(227, 224, 216);
-            button55.EnteredColor = Color.FromArgb(227, 224, 216);
-            button55.Font = new Font("IsaacGame", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            button55.Image = null;
-            button55.ImageAlign = ContentAlignment.MiddleLeft;
-            button55.InactiveColor = Color.FromArgb(227, 224, 216);
-            button55.Location = new Point(518, 208);
-            button55.Name = "button55";
-            button55.PressedBorderColor = Color.FromArgb(165, 37, 37);
-            button55.PressedColor = Color.FromArgb(165, 37, 37);
-            button55.Size = new Size(54, 44);
-            button55.TabIndex = 87;
-            button55.TextAlignment = StringAlignment.Center;
+            btn44.BackColor = Color.Transparent;
+            btn44.BorderColor = Color.FromArgb(227, 224, 216);
+            btn44.EnteredBorderColor = Color.FromArgb(227, 224, 216);
+            btn44.EnteredColor = Color.FromArgb(227, 224, 216);
+            btn44.Font = new Font("Microsoft Sans Serif", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btn44.Image = null;
+            btn44.ImageAlign = ContentAlignment.MiddleLeft;
+            btn44.InactiveColor = Color.FromArgb(227, 224, 216);
+            btn44.Location = new Point(196, 153);
+            btn44.Name = "btn44";
+            btn44.PressedBorderColor = Color.FromArgb(165, 37, 37);
+            btn44.PressedColor = Color.FromArgb(165, 37, 37);
+            btn44.Size = new Size(54, 44);
+            btn44.TabIndex = 87;
+            btn44.TextAlignment = StringAlignment.Center;
             // 
-            // button56
+            // btn34
             // 
-            button56.BackColor = Color.Transparent;
-            button56.BorderColor = Color.FromArgb(227, 224, 216);
-            button56.EnteredBorderColor = Color.FromArgb(227, 224, 216);
-            button56.EnteredColor = Color.FromArgb(227, 224, 216);
-            button56.Font = new Font("IsaacGame", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            button56.Image = null;
-            button56.ImageAlign = ContentAlignment.MiddleLeft;
-            button56.InactiveColor = Color.FromArgb(227, 224, 216);
-            button56.Location = new Point(518, 158);
-            button56.Name = "button56";
-            button56.PressedBorderColor = Color.FromArgb(165, 37, 37);
-            button56.PressedColor = Color.FromArgb(165, 37, 37);
-            button56.Size = new Size(54, 44);
-            button56.TabIndex = 86;
-            button56.TextAlignment = StringAlignment.Center;
+            btn34.BackColor = Color.Transparent;
+            btn34.BorderColor = Color.FromArgb(227, 224, 216);
+            btn34.EnteredBorderColor = Color.FromArgb(227, 224, 216);
+            btn34.EnteredColor = Color.FromArgb(227, 224, 216);
+            btn34.Font = new Font("Microsoft Sans Serif", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btn34.Image = null;
+            btn34.ImageAlign = ContentAlignment.MiddleLeft;
+            btn34.InactiveColor = Color.FromArgb(227, 224, 216);
+            btn34.Location = new Point(196, 103);
+            btn34.Name = "btn34";
+            btn34.PressedBorderColor = Color.FromArgb(165, 37, 37);
+            btn34.PressedColor = Color.FromArgb(165, 37, 37);
+            btn34.Size = new Size(54, 44);
+            btn34.TabIndex = 86;
+            btn34.TextAlignment = StringAlignment.Center;
             // 
-            // button57
+            // btn24
             // 
-            button57.BackColor = Color.Transparent;
-            button57.BorderColor = Color.FromArgb(227, 224, 216);
-            button57.EnteredBorderColor = Color.FromArgb(227, 224, 216);
-            button57.EnteredColor = Color.FromArgb(227, 224, 216);
-            button57.Font = new Font("IsaacGame", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            button57.Image = null;
-            button57.ImageAlign = ContentAlignment.MiddleLeft;
-            button57.InactiveColor = Color.FromArgb(227, 224, 216);
-            button57.Location = new Point(518, 108);
-            button57.Name = "button57";
-            button57.PressedBorderColor = Color.FromArgb(165, 37, 37);
-            button57.PressedColor = Color.FromArgb(165, 37, 37);
-            button57.Size = new Size(54, 44);
-            button57.TabIndex = 85;
-            button57.TextAlignment = StringAlignment.Center;
+            btn24.BackColor = Color.Transparent;
+            btn24.BorderColor = Color.FromArgb(227, 224, 216);
+            btn24.EnteredBorderColor = Color.FromArgb(227, 224, 216);
+            btn24.EnteredColor = Color.FromArgb(227, 224, 216);
+            btn24.Font = new Font("Microsoft Sans Serif", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btn24.Image = null;
+            btn24.ImageAlign = ContentAlignment.MiddleLeft;
+            btn24.InactiveColor = Color.FromArgb(227, 224, 216);
+            btn24.Location = new Point(196, 53);
+            btn24.Name = "btn24";
+            btn24.PressedBorderColor = Color.FromArgb(165, 37, 37);
+            btn24.PressedColor = Color.FromArgb(165, 37, 37);
+            btn24.Size = new Size(54, 44);
+            btn24.TabIndex = 85;
+            btn24.TextAlignment = StringAlignment.Center;
             // 
-            // button58
+            // btn14
             // 
-            button58.BackColor = Color.Transparent;
-            button58.BorderColor = Color.FromArgb(227, 224, 216);
-            button58.EnteredBorderColor = Color.FromArgb(227, 224, 216);
-            button58.EnteredColor = Color.FromArgb(227, 224, 216);
-            button58.Font = new Font("IsaacGame", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            button58.Image = null;
-            button58.ImageAlign = ContentAlignment.MiddleLeft;
-            button58.InactiveColor = Color.FromArgb(227, 224, 216);
-            button58.Location = new Point(518, 58);
-            button58.Name = "button58";
-            button58.PressedBorderColor = Color.FromArgb(165, 37, 37);
-            button58.PressedColor = Color.FromArgb(165, 37, 37);
-            button58.Size = new Size(54, 44);
-            button58.TabIndex = 84;
-            button58.TextAlignment = StringAlignment.Center;
+            btn14.BackColor = Color.Transparent;
+            btn14.BorderColor = Color.FromArgb(227, 224, 216);
+            btn14.EnteredBorderColor = Color.FromArgb(227, 224, 216);
+            btn14.EnteredColor = Color.FromArgb(227, 224, 216);
+            btn14.Font = new Font("Microsoft Sans Serif", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btn14.Image = null;
+            btn14.ImageAlign = ContentAlignment.MiddleLeft;
+            btn14.InactiveColor = Color.FromArgb(227, 224, 216);
+            btn14.Location = new Point(196, 3);
+            btn14.Name = "btn14";
+            btn14.PressedBorderColor = Color.FromArgb(165, 37, 37);
+            btn14.PressedColor = Color.FromArgb(165, 37, 37);
+            btn14.Size = new Size(54, 44);
+            btn14.TabIndex = 84;
+            btn14.TextAlignment = StringAlignment.Center;
             // 
-            // button59
+            // btn65
             // 
-            button59.BackColor = Color.Transparent;
-            button59.BorderColor = Color.FromArgb(227, 224, 216);
-            button59.EnteredBorderColor = Color.FromArgb(227, 224, 216);
-            button59.EnteredColor = Color.FromArgb(227, 224, 216);
-            button59.Font = new Font("IsaacGame", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            button59.Image = null;
-            button59.ImageAlign = ContentAlignment.MiddleLeft;
-            button59.InactiveColor = Color.FromArgb(227, 224, 216);
-            button59.Location = new Point(578, 308);
-            button59.Name = "button59";
-            button59.PressedBorderColor = Color.FromArgb(165, 37, 37);
-            button59.PressedColor = Color.FromArgb(165, 37, 37);
-            button59.Size = new Size(54, 44);
-            button59.TabIndex = 95;
-            button59.TextAlignment = StringAlignment.Center;
+            btn65.BackColor = Color.Transparent;
+            btn65.BorderColor = Color.FromArgb(227, 224, 216);
+            btn65.EnteredBorderColor = Color.FromArgb(227, 224, 216);
+            btn65.EnteredColor = Color.FromArgb(227, 224, 216);
+            btn65.Font = new Font("Microsoft Sans Serif", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btn65.Image = null;
+            btn65.ImageAlign = ContentAlignment.MiddleLeft;
+            btn65.InactiveColor = Color.FromArgb(227, 224, 216);
+            btn65.Location = new Point(256, 253);
+            btn65.Name = "btn65";
+            btn65.PressedBorderColor = Color.FromArgb(165, 37, 37);
+            btn65.PressedColor = Color.FromArgb(165, 37, 37);
+            btn65.Size = new Size(54, 44);
+            btn65.TabIndex = 95;
+            btn65.TextAlignment = StringAlignment.Center;
             // 
-            // button60
+            // btn55
             // 
-            button60.BackColor = Color.Transparent;
-            button60.BorderColor = Color.FromArgb(227, 224, 216);
-            button60.EnteredBorderColor = Color.FromArgb(227, 224, 216);
-            button60.EnteredColor = Color.FromArgb(227, 224, 216);
-            button60.Font = new Font("IsaacGame", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            button60.Image = null;
-            button60.ImageAlign = ContentAlignment.MiddleLeft;
-            button60.InactiveColor = Color.FromArgb(227, 224, 216);
-            button60.Location = new Point(578, 258);
-            button60.Name = "button60";
-            button60.PressedBorderColor = Color.FromArgb(165, 37, 37);
-            button60.PressedColor = Color.FromArgb(165, 37, 37);
-            button60.Size = new Size(54, 44);
-            button60.TabIndex = 94;
-            button60.TextAlignment = StringAlignment.Center;
+            btn55.BackColor = Color.Transparent;
+            btn55.BorderColor = Color.FromArgb(227, 224, 216);
+            btn55.EnteredBorderColor = Color.FromArgb(227, 224, 216);
+            btn55.EnteredColor = Color.FromArgb(227, 224, 216);
+            btn55.Font = new Font("Microsoft Sans Serif", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btn55.Image = null;
+            btn55.ImageAlign = ContentAlignment.MiddleLeft;
+            btn55.InactiveColor = Color.FromArgb(227, 224, 216);
+            btn55.Location = new Point(256, 203);
+            btn55.Name = "btn55";
+            btn55.PressedBorderColor = Color.FromArgb(165, 37, 37);
+            btn55.PressedColor = Color.FromArgb(165, 37, 37);
+            btn55.Size = new Size(54, 44);
+            btn55.TabIndex = 94;
+            btn55.TextAlignment = StringAlignment.Center;
             // 
-            // button61
+            // btn45
             // 
-            button61.BackColor = Color.Transparent;
-            button61.BorderColor = Color.FromArgb(227, 224, 216);
-            button61.EnteredBorderColor = Color.FromArgb(227, 224, 216);
-            button61.EnteredColor = Color.FromArgb(227, 224, 216);
-            button61.Font = new Font("IsaacGame", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            button61.Image = null;
-            button61.ImageAlign = ContentAlignment.MiddleLeft;
-            button61.InactiveColor = Color.FromArgb(227, 224, 216);
-            button61.Location = new Point(578, 208);
-            button61.Name = "button61";
-            button61.PressedBorderColor = Color.FromArgb(165, 37, 37);
-            button61.PressedColor = Color.FromArgb(165, 37, 37);
-            button61.Size = new Size(54, 44);
-            button61.TabIndex = 93;
-            button61.TextAlignment = StringAlignment.Center;
+            btn45.BackColor = Color.Transparent;
+            btn45.BorderColor = Color.FromArgb(227, 224, 216);
+            btn45.EnteredBorderColor = Color.FromArgb(227, 224, 216);
+            btn45.EnteredColor = Color.FromArgb(227, 224, 216);
+            btn45.Font = new Font("Microsoft Sans Serif", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btn45.Image = null;
+            btn45.ImageAlign = ContentAlignment.MiddleLeft;
+            btn45.InactiveColor = Color.FromArgb(227, 224, 216);
+            btn45.Location = new Point(256, 153);
+            btn45.Name = "btn45";
+            btn45.PressedBorderColor = Color.FromArgb(165, 37, 37);
+            btn45.PressedColor = Color.FromArgb(165, 37, 37);
+            btn45.Size = new Size(54, 44);
+            btn45.TabIndex = 93;
+            btn45.TextAlignment = StringAlignment.Center;
             // 
-            // button62
+            // btn35
             // 
-            button62.BackColor = Color.Transparent;
-            button62.BorderColor = Color.FromArgb(227, 224, 216);
-            button62.EnteredBorderColor = Color.FromArgb(227, 224, 216);
-            button62.EnteredColor = Color.FromArgb(227, 224, 216);
-            button62.Font = new Font("IsaacGame", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            button62.Image = null;
-            button62.ImageAlign = ContentAlignment.MiddleLeft;
-            button62.InactiveColor = Color.FromArgb(227, 224, 216);
-            button62.Location = new Point(578, 158);
-            button62.Name = "button62";
-            button62.PressedBorderColor = Color.FromArgb(165, 37, 37);
-            button62.PressedColor = Color.FromArgb(165, 37, 37);
-            button62.Size = new Size(54, 44);
-            button62.TabIndex = 92;
-            button62.TextAlignment = StringAlignment.Center;
+            btn35.BackColor = Color.Transparent;
+            btn35.BorderColor = Color.FromArgb(227, 224, 216);
+            btn35.EnteredBorderColor = Color.FromArgb(227, 224, 216);
+            btn35.EnteredColor = Color.FromArgb(227, 224, 216);
+            btn35.Font = new Font("Microsoft Sans Serif", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btn35.Image = null;
+            btn35.ImageAlign = ContentAlignment.MiddleLeft;
+            btn35.InactiveColor = Color.FromArgb(227, 224, 216);
+            btn35.Location = new Point(256, 103);
+            btn35.Name = "btn35";
+            btn35.PressedBorderColor = Color.FromArgb(165, 37, 37);
+            btn35.PressedColor = Color.FromArgb(165, 37, 37);
+            btn35.Size = new Size(54, 44);
+            btn35.TabIndex = 92;
+            btn35.TextAlignment = StringAlignment.Center;
             // 
-            // button63
+            // btn25
             // 
-            button63.BackColor = Color.Transparent;
-            button63.BorderColor = Color.FromArgb(227, 224, 216);
-            button63.EnteredBorderColor = Color.FromArgb(227, 224, 216);
-            button63.EnteredColor = Color.FromArgb(227, 224, 216);
-            button63.Font = new Font("IsaacGame", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            button63.Image = null;
-            button63.ImageAlign = ContentAlignment.MiddleLeft;
-            button63.InactiveColor = Color.FromArgb(227, 224, 216);
-            button63.Location = new Point(578, 108);
-            button63.Name = "button63";
-            button63.PressedBorderColor = Color.FromArgb(165, 37, 37);
-            button63.PressedColor = Color.FromArgb(165, 37, 37);
-            button63.Size = new Size(54, 44);
-            button63.TabIndex = 91;
-            button63.TextAlignment = StringAlignment.Center;
+            btn25.BackColor = Color.Transparent;
+            btn25.BorderColor = Color.FromArgb(227, 224, 216);
+            btn25.EnteredBorderColor = Color.FromArgb(227, 224, 216);
+            btn25.EnteredColor = Color.FromArgb(227, 224, 216);
+            btn25.Font = new Font("Microsoft Sans Serif", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btn25.Image = null;
+            btn25.ImageAlign = ContentAlignment.MiddleLeft;
+            btn25.InactiveColor = Color.FromArgb(227, 224, 216);
+            btn25.Location = new Point(256, 53);
+            btn25.Name = "btn25";
+            btn25.PressedBorderColor = Color.FromArgb(165, 37, 37);
+            btn25.PressedColor = Color.FromArgb(165, 37, 37);
+            btn25.Size = new Size(54, 44);
+            btn25.TabIndex = 91;
+            btn25.TextAlignment = StringAlignment.Center;
             // 
-            // button64
+            // btn15
             // 
-            button64.BackColor = Color.Transparent;
-            button64.BorderColor = Color.FromArgb(227, 224, 216);
-            button64.EnteredBorderColor = Color.FromArgb(227, 224, 216);
-            button64.EnteredColor = Color.FromArgb(227, 224, 216);
-            button64.Font = new Font("IsaacGame", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            button64.Image = null;
-            button64.ImageAlign = ContentAlignment.MiddleLeft;
-            button64.InactiveColor = Color.FromArgb(227, 224, 216);
-            button64.Location = new Point(578, 58);
-            button64.Name = "button64";
-            button64.PressedBorderColor = Color.FromArgb(165, 37, 37);
-            button64.PressedColor = Color.FromArgb(165, 37, 37);
-            button64.Size = new Size(54, 44);
-            button64.TabIndex = 90;
-            button64.TextAlignment = StringAlignment.Center;
+            btn15.BackColor = Color.Transparent;
+            btn15.BorderColor = Color.FromArgb(227, 224, 216);
+            btn15.EnteredBorderColor = Color.FromArgb(227, 224, 216);
+            btn15.EnteredColor = Color.FromArgb(227, 224, 216);
+            btn15.Font = new Font("Microsoft Sans Serif", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btn15.Image = null;
+            btn15.ImageAlign = ContentAlignment.MiddleLeft;
+            btn15.InactiveColor = Color.FromArgb(227, 224, 216);
+            btn15.Location = new Point(256, 3);
+            btn15.Name = "btn15";
+            btn15.PressedBorderColor = Color.FromArgb(165, 37, 37);
+            btn15.PressedColor = Color.FromArgb(165, 37, 37);
+            btn15.Size = new Size(54, 44);
+            btn15.TabIndex = 90;
+            btn15.TextAlignment = StringAlignment.Center;
             // 
             // pictureBox1
             // 
@@ -1312,151 +1315,163 @@
             pictureBox1.TabIndex = 96;
             pictureBox1.TabStop = false;
             // 
+            // gbTabuleiroIssac
+            // 
+            gbTabuleiroIssac.BackColor = SystemColors.ButtonFace;
+            gbTabuleiroIssac.Controls.Add(btn65);
+            gbTabuleiroIssac.Controls.Add(btn55);
+            gbTabuleiroIssac.Controls.Add(btn45);
+            gbTabuleiroIssac.Controls.Add(btn35);
+            gbTabuleiroIssac.Controls.Add(btn25);
+            gbTabuleiroIssac.Controls.Add(btn15);
+            gbTabuleiroIssac.Controls.Add(btn64);
+            gbTabuleiroIssac.Controls.Add(btn54);
+            gbTabuleiroIssac.Controls.Add(btn44);
+            gbTabuleiroIssac.Controls.Add(btn34);
+            gbTabuleiroIssac.Controls.Add(btn24);
+            gbTabuleiroIssac.Controls.Add(btn14);
+            gbTabuleiroIssac.Controls.Add(btn63);
+            gbTabuleiroIssac.Controls.Add(btn53);
+            gbTabuleiroIssac.Controls.Add(btn43);
+            gbTabuleiroIssac.Controls.Add(btn33);
+            gbTabuleiroIssac.Controls.Add(btn23);
+            gbTabuleiroIssac.Controls.Add(btn13);
+            gbTabuleiroIssac.Controls.Add(button41);
+            gbTabuleiroIssac.Controls.Add(button42);
+            gbTabuleiroIssac.Controls.Add(button43);
+            gbTabuleiroIssac.Controls.Add(button44);
+            gbTabuleiroIssac.Controls.Add(button45);
+            gbTabuleiroIssac.Controls.Add(button46);
+            gbTabuleiroIssac.Controls.Add(btn62);
+            gbTabuleiroIssac.Controls.Add(btn52);
+            gbTabuleiroIssac.Controls.Add(btn42);
+            gbTabuleiroIssac.Controls.Add(btn32);
+            gbTabuleiroIssac.Controls.Add(btn22);
+            gbTabuleiroIssac.Controls.Add(btn12);
+            gbTabuleiroIssac.Controls.Add(btn61);
+            gbTabuleiroIssac.Controls.Add(btn51);
+            gbTabuleiroIssac.Controls.Add(btn41);
+            gbTabuleiroIssac.Controls.Add(btn31);
+            gbTabuleiroIssac.Controls.Add(btn21);
+            gbTabuleiroIssac.Controls.Add(btn11);
+            gbTabuleiroIssac.Location = new Point(322, 55);
+            gbTabuleiroIssac.Name = "gbTabuleiroIssac";
+            gbTabuleiroIssac.Size = new Size(338, 308);
+            gbTabuleiroIssac.TabIndex = 97;
+            gbTabuleiroIssac.TabStop = false;
+            // 
             // TermoOfIsaac
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
             BackgroundImage = (Image)resources.GetObject("$this.BackgroundImage");
             ClientSize = new Size(1002, 561);
+            Controls.Add(gbTabuleiroIssac);
             Controls.Add(pictureBox1);
-            Controls.Add(button59);
-            Controls.Add(button60);
-            Controls.Add(button61);
-            Controls.Add(button62);
-            Controls.Add(button63);
-            Controls.Add(button64);
-            Controls.Add(button53);
-            Controls.Add(button54);
-            Controls.Add(button55);
-            Controls.Add(button56);
-            Controls.Add(button57);
-            Controls.Add(button58);
-            Controls.Add(button47);
-            Controls.Add(button48);
-            Controls.Add(button49);
-            Controls.Add(button50);
-            Controls.Add(button51);
-            Controls.Add(button52);
-            Controls.Add(button41);
-            Controls.Add(button42);
-            Controls.Add(button43);
-            Controls.Add(button44);
-            Controls.Add(button45);
-            Controls.Add(button46);
-            Controls.Add(button35);
-            Controls.Add(button36);
-            Controls.Add(button37);
-            Controls.Add(button38);
-            Controls.Add(button39);
-            Controls.Add(button40);
-            Controls.Add(button34);
-            Controls.Add(button33);
-            Controls.Add(button31);
-            Controls.Add(button27);
-            Controls.Add(button3);
-            Controls.Add(button32);
-            Controls.Add(button23);
-            Controls.Add(button24);
-            Controls.Add(button25);
-            Controls.Add(button26);
-            Controls.Add(button28);
-            Controls.Add(button29);
-            Controls.Add(button30);
-            Controls.Add(button22);
-            Controls.Add(button21);
-            Controls.Add(button12);
-            Controls.Add(button13);
-            Controls.Add(button14);
-            Controls.Add(button15);
-            Controls.Add(button16);
-            Controls.Add(button17);
-            Controls.Add(button18);
-            Controls.Add(button19);
-            Controls.Add(button20);
-            Controls.Add(button10);
-            Controls.Add(button9);
-            Controls.Add(button8);
-            Controls.Add(button7);
-            Controls.Add(button6);
-            Controls.Add(button5);
-            Controls.Add(button4);
-            Controls.Add(button2);
-            Controls.Add(button1);
-            Controls.Add(button11);
+            Controls.Add(btnTeclaM);
+            Controls.Add(btnTeclaN);
+            Controls.Add(btnTeclaB);
+            Controls.Add(btnTeclaV);
+            Controls.Add(btnTeclaC);
+            Controls.Add(btnTeclaX);
+            Controls.Add(btnTeclaZ);
+            Controls.Add(btnApagar);
+            Controls.Add(btnEnter);
+            Controls.Add(btnTeclaL);
+            Controls.Add(btnTeclaK);
+            Controls.Add(btnTeclaJ);
+            Controls.Add(btnTeclaH);
+            Controls.Add(btnTeclaG);
+            Controls.Add(btnTeclaF);
+            Controls.Add(btnTeclaD);
+            Controls.Add(btnTeclaS);
+            Controls.Add(btnTeclaA);
+            Controls.Add(btnTeclaP);
+            Controls.Add(btnTeclaO);
+            Controls.Add(btnTeclaI);
+            Controls.Add(btnTeclaU);
+            Controls.Add(btnTeclaY);
+            Controls.Add(btnTeclaT);
+            Controls.Add(btnTeclaR);
+            Controls.Add(btnTeclaE);
+            Controls.Add(btnTeclaW);
+            Controls.Add(btnTeclaQ);
             Icon = (Icon)resources.GetObject("$this.Icon");
             Name = "TermoOfIsaac";
             ShowInTaskbar = false;
             StartPosition = FormStartPosition.CenterScreen;
             Text = "Termo of Isaac";
             ((System.ComponentModel.ISupportInitialize)pictureBox1).EndInit();
+            gbTabuleiroIssac.ResumeLayout(false);
             ResumeLayout(false);
         }
 
         #endregion
-        private ReaLTaiizor.Controls.Button button11;
-        private ReaLTaiizor.Controls.Button button1;
-        private ReaLTaiizor.Controls.Button button2;
-        private ReaLTaiizor.Controls.Button button4;
-        private ReaLTaiizor.Controls.Button button5;
-        private ReaLTaiizor.Controls.Button button6;
-        private ReaLTaiizor.Controls.Button button7;
-        private ReaLTaiizor.Controls.Button button8;
-        private ReaLTaiizor.Controls.Button button9;
-        private ReaLTaiizor.Controls.Button button10;
-        private ReaLTaiizor.Controls.Button button12;
-        private ReaLTaiizor.Controls.Button button13;
-        private ReaLTaiizor.Controls.Button button14;
-        private ReaLTaiizor.Controls.Button button15;
-        private ReaLTaiizor.Controls.Button button16;
-        private ReaLTaiizor.Controls.Button button17;
-        private ReaLTaiizor.Controls.Button button18;
-        private ReaLTaiizor.Controls.Button button19;
-        private ReaLTaiizor.Controls.Button button20;
-        private ReaLTaiizor.Controls.Button button21;
-        private ReaLTaiizor.Controls.Button button22;
-        private ReaLTaiizor.Controls.Button button23;
-        private ReaLTaiizor.Controls.Button button24;
-        private ReaLTaiizor.Controls.Button button25;
-        private ReaLTaiizor.Controls.Button button26;
-        private ReaLTaiizor.Controls.Button button28;
-        private ReaLTaiizor.Controls.Button button29;
-        private ReaLTaiizor.Controls.Button button30;
-        private ReaLTaiizor.Controls.Button button32;
-        private ReaLTaiizor.Controls.Button button3;
-        private ReaLTaiizor.Controls.Button button27;
-        private ReaLTaiizor.Controls.Button button31;
-        private ReaLTaiizor.Controls.Button button33;
-        private ReaLTaiizor.Controls.Button button34;
-        private ReaLTaiizor.Controls.Button button35;
-        private ReaLTaiizor.Controls.Button button36;
-        private ReaLTaiizor.Controls.Button button37;
-        private ReaLTaiizor.Controls.Button button38;
-        private ReaLTaiizor.Controls.Button button39;
-        private ReaLTaiizor.Controls.Button button40;
+        private ReaLTaiizor.Controls.Button btnTeclaQ;
+        private ReaLTaiizor.Controls.Button btnTeclaW;
+        private ReaLTaiizor.Controls.Button btnTeclaE;
+        private ReaLTaiizor.Controls.Button btnTeclaR;
+        private ReaLTaiizor.Controls.Button btnTeclaT;
+        private ReaLTaiizor.Controls.Button btnTeclaY;
+        private ReaLTaiizor.Controls.Button btnTeclaU;
+        private ReaLTaiizor.Controls.Button btnTeclaI;
+        private ReaLTaiizor.Controls.Button btnTeclaO;
+        private ReaLTaiizor.Controls.Button btnTeclaP;
+        private ReaLTaiizor.Controls.Button btnTeclaL;
+        private ReaLTaiizor.Controls.Button btnTeclaK;
+        private ReaLTaiizor.Controls.Button btnTeclaJ;
+        private ReaLTaiizor.Controls.Button btnTeclaH;
+        private ReaLTaiizor.Controls.Button btnTeclaG;
+        private ReaLTaiizor.Controls.Button btnTeclaF;
+        private ReaLTaiizor.Controls.Button btnTeclaD;
+        private ReaLTaiizor.Controls.Button btnTeclaS;
+        private ReaLTaiizor.Controls.Button btnTeclaA;
+        private ReaLTaiizor.Controls.Button btnEnter;
+        private ReaLTaiizor.Controls.Button btnApagar;
+        private ReaLTaiizor.Controls.Button btnTeclaM;
+        private ReaLTaiizor.Controls.Button btnTeclaN;
+        private ReaLTaiizor.Controls.Button btnTeclaB;
+        private ReaLTaiizor.Controls.Button btnTeclaV;
+        private ReaLTaiizor.Controls.Button btnTeclaC;
+        private ReaLTaiizor.Controls.Button btnTeclaX;
+        private ReaLTaiizor.Controls.Button btnTeclaZ;
+        private ReaLTaiizor.Controls.Button btn11;
+        private ReaLTaiizor.Controls.Button btn21;
+        private ReaLTaiizor.Controls.Button btn31;
+        private ReaLTaiizor.Controls.Button btn41;
+        private ReaLTaiizor.Controls.Button btn51;
+        private ReaLTaiizor.Controls.Button btn61;
+        private ReaLTaiizor.Controls.Button btn62;
+        private ReaLTaiizor.Controls.Button btn52;
+        private ReaLTaiizor.Controls.Button btn42;
+        private ReaLTaiizor.Controls.Button btn32;
+        private ReaLTaiizor.Controls.Button btn22;
+        private ReaLTaiizor.Controls.Button btn12;
         private ReaLTaiizor.Controls.Button button41;
         private ReaLTaiizor.Controls.Button button42;
         private ReaLTaiizor.Controls.Button button43;
         private ReaLTaiizor.Controls.Button button44;
         private ReaLTaiizor.Controls.Button button45;
         private ReaLTaiizor.Controls.Button button46;
-        private ReaLTaiizor.Controls.Button button47;
-        private ReaLTaiizor.Controls.Button button48;
-        private ReaLTaiizor.Controls.Button button49;
-        private ReaLTaiizor.Controls.Button button50;
-        private ReaLTaiizor.Controls.Button button51;
-        private ReaLTaiizor.Controls.Button button52;
-        private ReaLTaiizor.Controls.Button button53;
-        private ReaLTaiizor.Controls.Button button54;
-        private ReaLTaiizor.Controls.Button button55;
-        private ReaLTaiizor.Controls.Button button56;
-        private ReaLTaiizor.Controls.Button button57;
-        private ReaLTaiizor.Controls.Button button58;
-        private ReaLTaiizor.Controls.Button button59;
-        private ReaLTaiizor.Controls.Button button60;
-        private ReaLTaiizor.Controls.Button button61;
-        private ReaLTaiizor.Controls.Button button62;
-        private ReaLTaiizor.Controls.Button button63;
-        private ReaLTaiizor.Controls.Button button64;
+        private ReaLTaiizor.Controls.Button btn63;
+        private ReaLTaiizor.Controls.Button btn53;
+        private ReaLTaiizor.Controls.Button btn43;
+        private ReaLTaiizor.Controls.Button btn33;
+        private ReaLTaiizor.Controls.Button btn23;
+        private ReaLTaiizor.Controls.Button btn13;
+        private ReaLTaiizor.Controls.Button btn64;
+        private ReaLTaiizor.Controls.Button btn54;
+        private ReaLTaiizor.Controls.Button btn44;
+        private ReaLTaiizor.Controls.Button btn34;
+        private ReaLTaiizor.Controls.Button btn24;
+        private ReaLTaiizor.Controls.Button btn14;
+        private ReaLTaiizor.Controls.Button btn65;
+        private ReaLTaiizor.Controls.Button btn55;
+        private ReaLTaiizor.Controls.Button btn45;
+        private ReaLTaiizor.Controls.Button btn35;
+        private ReaLTaiizor.Controls.Button btn25;
+        private ReaLTaiizor.Controls.Button btn15;
         private PictureBox pictureBox1;
+        private GroupBox gbTabuleiroIssac;
     }
 }

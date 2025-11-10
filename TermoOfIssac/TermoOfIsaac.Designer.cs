@@ -516,6 +516,7 @@
             btnApagar.TabIndex = 42;
             btnApagar.Text = "⌫";
             btnApagar.TextAlignment = StringAlignment.Center;
+            btnApagar.Click += btnApagar_Click;
             // 
             // btnTeclaM
             // 

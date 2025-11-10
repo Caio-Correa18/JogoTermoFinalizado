@@ -86,7 +86,7 @@ namespace TermoOfIssac
             gbTabuleiroIssac.BackColor = Color.Transparent;
         }
 
-        
+
 
         private void btnEnter_Click_1(object sender, EventArgs e)
         {
@@ -114,6 +114,16 @@ namespace TermoOfIssac
                 coluna = 1;
             }
 
+        }
+
+        private void btnApagar_Click(object sender, EventArgs e)
+        {
+            if (coluna <= 1) return;
+            coluna--;
+            var linha = termo.palavraAtual;
+            var nomeButton = $"btn{linha}{coluna}";
+            var buttonTabuleiro = RetornaBotao(nomeButton);
+            buttonTabuleiro.Text = "";
         }
     }
 }
